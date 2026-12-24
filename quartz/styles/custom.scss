@@ -1,0 +1,32 @@
+@use "./base.scss";
+
+// Chinese reading typography and system CJK font fallbacks
+:root {
+  --headerFont:
+    "Noto Serif SC", "Songti SC", "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC",
+    "Microsoft YaHei", system-ui, sans-serif;
+  --bodyFont:
+    "Noto Sans SC", "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei",
+    system-ui, -apple-system, sans-serif;
+}
+
+article {
+  p,
+  li {
+    line-height: 1.82;
+    letter-spacing: 0.01em;
+  }
+
+  h2 {
+    margin-top: 2.2rem;
+    padding-bottom: 0.25rem;
+  }
+
+  h3 {
+    margin-top: 1.6rem;
+  }
+
+  blockquote {
+    line-height: 1.75;
+  }
+}
