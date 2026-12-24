@@ -1,8 +1,10 @@
 ---
 title: 换了不同模型盲审，为什么还是可能一起漏掉同一个坑？
 date: 2026-12-24
+aliases:
+  - notes/correlated-errors-condorcet
 tags:
-  - 认知笔记
+  - 认知拓展
   - 共因失效
   - 孔多塞陪审团定理
   - 多模型评审

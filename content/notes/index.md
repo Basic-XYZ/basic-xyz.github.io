@@ -1,10 +1,45 @@
 ---
-title: 知识与认知笔记
-description: 围绕工程机制、决策判断与跨领域模型的长期笔记。
+title: 笔记与随笔
+date: 2026-12-24
+aliases:
+  - essays/index
+  - essays
+description: 日常读书笔记、跨界思考、随笔反思与面向社媒的公开长短稿。
+cssclasses:
+  - section-index
 ---
 
-本栏目收录经过拆解与校验的知识与认知笔记，关注底层机制、直觉边界与可迁移的检查动作，并通过双链持续串联。
+<section class="ed-section-banner is-amber">
+  <div class="ed-banner-kicker">NOTES &amp; ESSAYS · READING &amp; REFLECTIONS</div>
+  <p class="ed-banner-lead">整合日常读书笔记、跨界观察、阶段性随笔反思，以及适合同步转发到社媒的轻内容。相比「认知拓展」的严格 ZPD 训练框架，这里更松弛、更贴近真实阅读与思考的当下切片。</p>
+</section>
 
-## 精选入口
+## 内容切面
 
-- [[notes/correlated-errors-condorcet|换了不同模型盲审，为什么还是可能一起漏掉同一个坑？]] — 区分「换评审主体」与「切断共因相关性」，拆解多方交叉验证中的相关误差天花板与反孔多塞效应。
+<div class="ed-topic-grid is-three">
+  <div class="ed-topic-card">
+    <div class="ed-topic-head">
+      <span class="ed-topic-num">01 · READING</span>
+    </div>
+    <h3>读书与概念摘记</h3>
+    <p>留下真正改变过判断框架的书摘、论文笔记与可复用的心智模型。</p>
+  </div>
+  <div class="ed-topic-card">
+    <div class="ed-topic-head">
+      <span class="ed-topic-num">02 · ESSAYS</span>
+    </div>
+    <h3>随笔与阶段复盘</h3>
+    <p>脱离具体任务的零散观察、工作方式演化与长期个人反思。</p>
+  </div>
+  <div class="ed-topic-card">
+    <div class="ed-topic-head">
+      <span class="ed-topic-num">03 · SOCIAL</span>
+    </div>
+    <h3>公开长短稿</h3>
+    <p>面向外部读者、适合同步沉淀与转发交流的轻观点与实践记录。</p>
+  </div>
+</div>
+
+<div class="ed-empty-note">
+  <strong>栏目说明：</strong>原「随笔与反思」已整合归并至本栏目，既有旧路径会自动跳转至此；原首篇共因失效长文已独立迁入 <a class="internal" href="../cognitive/correlated-errors-condorcet">认知拓展专栏</a>。
+</div>

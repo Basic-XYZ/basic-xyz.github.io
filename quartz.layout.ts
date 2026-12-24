@@ -14,6 +14,36 @@ export const sharedPageComponents: SharedLayout = {
   }),
 }
 
+const explorerSortFn = (a: { isFolder: boolean; slugSegment: string; displayName: string }, b: { isFolder: boolean; slugSegment: string; displayName: string }) => {
+  const folderOrder: Record<string, number> = {
+    cognitive: 1,
+    agent: 2,
+    projects: 3,
+    notes: 4,
+  }
+
+  if (a.isFolder && b.isFolder) {
+    const orderA = folderOrder[a.slugSegment] ?? 99
+    const orderB = folderOrder[b.slugSegment] ?? 99
+    if (orderA !== orderB) {
+      return orderA - orderB
+    }
+    return a.displayName.localeCompare(b.displayName, "zh-CN", {
+      numeric: true,
+      sensitivity: "base",
+    })
+  }
+
+  if (!a.isFolder && !b.isFolder) {
+    return a.displayName.localeCompare(b.displayName, "zh-CN", {
+      numeric: true,
+      sensitivity: "base",
+    })
+  }
+
+  return a.isFolder ? -1 : 1
+}
+
 // components for pages that display a single page (e.g. a single note)
 export const defaultContentPageLayout: PageLayout = {
   beforeBody: [
@@ -21,9 +51,18 @@ export const defaultContentPageLayout: PageLayout = {
       component: Component.Breadcrumbs(),
       condition: (page) => page.fileData.slug !== "index",
     }),
-    Component.ArticleTitle(),
-    Component.ContentMeta(),
-    Component.TagList(),
+    Component.ConditionalRender({
+      component: Component.ArticleTitle(),
+      condition: (page) => page.fileData.slug !== "index",
+    }),
+    Component.ConditionalRender({
+      component: Component.ContentMeta(),
+      condition: (page) => page.fileData.slug !== "index",
+    }),
+    Component.ConditionalRender({
+      component: Component.TagList(),
+      condition: (page) => page.fileData.slug !== "index",
+    }),
   ],
   left: [
     Component.PageTitle(),
@@ -40,6 +79,7 @@ export const defaultContentPageLayout: PageLayout = {
     }),
     Component.Explorer({
       folderDefaultState: "open",
+      sortFn: explorerSortFn,
     }),
   ],
   right: [
@@ -51,7 +91,7 @@ export const defaultContentPageLayout: PageLayout = {
 
 // components for pages that display lists of pages (e.g. tags or folders)
 export const defaultListPageLayout: PageLayout = {
-  beforeBody: [Component.Breadcrumbs(), Component.ArticleTitle(), Component.ContentMeta()],
+  beforeBody: [Component.Breadcrumbs(), Component.ArticleTitle()],
   left: [
     Component.PageTitle(),
     Component.MobileOnly(Component.Spacer()),
@@ -66,6 +106,7 @@ export const defaultListPageLayout: PageLayout = {
     }),
     Component.Explorer({
       folderDefaultState: "open",
+      sortFn: explorerSortFn,
     }),
   ],
   right: [Component.Graph(), Component.Backlinks()],
