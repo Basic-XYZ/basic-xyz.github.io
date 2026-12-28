@@ -1,6 +1,6 @@
 ---
 title: 认知拓展
-date: 2026-12-24
+date: 2026-12-25
 description: 基于 /baku-cognitive-expander 与维果茨基「最近发展区（ZPD）」长期坚持的独立判断盲区训练专栏。
 cssclasses:
   - section-index
@@ -30,9 +30,27 @@ cssclasses:
 
 ## 已发布篇目
 
+<a class="ed-featured-card internal" href="../cognitive/legibility-vs-metis">
+  <div class="ed-featured-media">
+    <img src="../assets/legibility-vs-metis/hero-legibility-metis.webp" alt="把混乱变成机器可检的规范，为什么常常先变好、后变脆？" loading="eager" />
+  </div>
+  <div class="ed-featured-body">
+    <div class="ed-featured-kicker-row">
+      <span class="ed-featured-kicker">ISSUE 02 · 2026-12-25</span>
+      <span class="ed-pill is-teal">可读性陷阱 · 实践知识</span>
+    </div>
+    <div class="ed-featured-title">把混乱变成机器可检的规范，为什么常常先变好、后变脆？</div>
+    <p class="ed-featured-excerpt">可读性简化从来不是免费午餐，它是一次有损压缩——从普鲁士科学林业与 WHO 手术核查表的正反证据出发，拆解「先变好、后变脆」的两阶段陷阱、封闭硬不变量与开放高变语境的分水岭，以及 15 秒双问自查动作。</p>
+    <div class="ed-featured-footer">
+      <span class="ed-featured-tags">机制拆解 · 2 张图解 · 3 道迁移题</span>
+      <span class="ed-featured-cta">进入本篇阅读 →</span>
+    </div>
+  </div>
+</a>
+
 <a class="ed-featured-card internal" href="../cognitive/correlated-errors-condorcet">
   <div class="ed-featured-media">
-    <img src="../assets/correlated-errors/hero-correlated-blindspot.webp" alt="换了不同模型盲审，为什么还是可能一起漏掉同一个坑？" loading="eager" />
+    <img src="../assets/correlated-errors/hero-correlated-blindspot.webp" alt="换了不同模型盲审，为什么还是可能一起漏掉同一个坑？" loading="lazy" />
   </div>
   <div class="ed-featured-body">
     <div class="ed-featured-kicker-row">

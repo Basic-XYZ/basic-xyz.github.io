@@ -1,6 +1,6 @@
 ---
 title: Basic-XYZ
-date: 2026-12-24
+date: 2026-12-25
 description: Baku 的个人出版物与公开工作台：认知拓展连载、Agent 踩坑录、开源项目与长期公开写作。
 cssclasses:
   - home-page
@@ -20,7 +20,7 @@ cssclasses:
       <span class="ed-chip">中文工作流</span>
     </div>
     <div class="ed-masthead-actions">
-      <a class="ed-btn-primary internal" href="./cognitive/correlated-errors-condorcet">从第一篇认知拓展开始 →</a>
+      <a class="ed-btn-primary internal" href="./cognitive/legibility-vs-metis">阅读最新认知拓展 →</a>
       <a class="ed-btn-secondary" href="https://github.com/Basic-XYZ" target="_blank" rel="noopener">GitHub @Basic-XYZ</a>
       <a class="ed-btn-secondary" href="/index.xml" data-router-ignore="true" target="_blank" rel="noopener">RSS 订阅</a>
     </div>
@@ -59,19 +59,19 @@ cssclasses:
 
 ## 正在连载
 
-<a class="ed-featured-card internal" href="./cognitive/correlated-errors-condorcet">
+<a class="ed-featured-card internal" href="./cognitive/legibility-vs-metis">
   <div class="ed-featured-media">
-    <img src="./assets/correlated-errors/hero-correlated-blindspot.webp" alt="换了不同模型盲审，为什么还是可能一起漏掉同一个坑？" loading="eager" />
+    <img src="./assets/legibility-vs-metis/hero-legibility-metis.webp" alt="把混乱变成机器可检的规范，为什么常常先变好、后变脆？" loading="eager" />
   </div>
   <div class="ed-featured-body">
     <div class="ed-featured-kicker-row">
-      <span class="ed-featured-kicker">COGNITIVE LAB · ISSUE 01</span>
+      <span class="ed-featured-kicker">COGNITIVE LAB · ISSUE 02</span>
       <span class="ed-pill is-red">认知拓展</span>
     </div>
-    <div class="ed-featured-title">换了不同模型盲审，为什么还是可能一起漏掉同一个坑？</div>
-    <p class="ed-featured-excerpt">换了不同评审主体，只切断了“互相抄作业”，并未切断共享规格、模态与先验带来的共因盲区——拆解相关误差天花板、反孔多塞效应与 10 秒正交体检动作。</p>
+    <div class="ed-featured-title">把混乱变成机器可检的规范，为什么常常先变好、后变脆？</div>
+    <p class="ed-featured-excerpt">可读性简化是一次有损压缩——从普鲁士科学林业与 WHO 手术核查表的正反证据出发，拆解「先变好、后变脆」的两阶段陷阱、封闭硬不变量与开放高变语境的分水岭，以及 15 秒双问自查动作。</p>
     <div class="ed-featured-footer">
-      <span class="ed-featured-tags">2026-12-24 · 机制拆解 + 3 道迁移题</span>
+      <span class="ed-featured-tags">2026-12-25 · 机制拆解 + 3 道迁移题</span>
       <span class="ed-featured-cta">进入本篇阅读 →</span>
     </div>
   </div>
@@ -83,7 +83,7 @@ cssclasses:
   <a class="ed-bento-card is-red internal" href="./cognitive/">
     <div class="ed-bento-top">
       <span class="ed-bento-num">01</span>
-      <span class="ed-status-tag is-red">1 篇已发</span>
+      <span class="ed-status-tag is-red">2 篇已发</span>
     </div>
     <div class="ed-bento-titles">
       <span class="ed-bento-title">认知拓展</span>
@@ -165,6 +165,12 @@ cssclasses:
 ## 最新公开动态
 
 <ul class="ed-dispatch-list">
+  <li class="ed-dispatch-item">
+    <time class="ed-dispatch-date" datetime="2026-12-25">2026-12-25</time>
+    <span class="ed-pill is-red">认知拓展</span>
+    <a class="ed-dispatch-title internal" href="./cognitive/legibility-vs-metis">把混乱变成机器可检的规范，为什么常常先变好、后变脆？</a>
+    <span class="ed-dispatch-arrow" aria-hidden="true">→</span>
+  </li>
   <li class="ed-dispatch-item">
     <time class="ed-dispatch-date" datetime="2026-12-24">2026-12-24</time>
     <span class="ed-pill is-red">认知拓展</span>

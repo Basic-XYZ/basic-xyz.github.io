@@ -524,7 +524,8 @@ article {
   padding: 0.65rem 0.5rem 0.45rem;
   box-sizing: border-box;
 
-  svg.ed-condorcet-svg {
+  svg.ed-condorcet-svg,
+  svg.ed-mechanism-svg {
     display: block;
     width: 100%;
     height: auto;
@@ -548,6 +549,35 @@ article {
       opacity: 0.75;
     }
 
+    .svg-threshold-red {
+      stroke: var(--ed-red);
+      stroke-width: 1.5;
+      stroke-dasharray: 5 4;
+      opacity: 0.85;
+    }
+
+    .svg-stage-bg-teal {
+      fill: var(--ed-teal);
+      opacity: 0.055;
+    }
+
+    .svg-stage-bg-red {
+      fill: var(--ed-red);
+      opacity: 0.055;
+    }
+
+    .svg-stage-pill-teal {
+      fill: var(--ed-teal-soft);
+      stroke: var(--ed-teal-border);
+      stroke-width: 1;
+    }
+
+    .svg-stage-pill-red {
+      fill: var(--ed-red-soft);
+      stroke: var(--ed-red-border);
+      stroke-width: 1;
+    }
+
     .svg-curve-teal {
       fill: none;
       stroke: var(--ed-teal);
@@ -565,12 +595,48 @@ article {
       stroke-linejoin: round;
     }
 
+    .svg-curve-dotted-amber {
+      fill: none;
+      stroke: var(--ed-amber);
+      stroke-width: 2.7;
+      stroke-dasharray: 3 4.5;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+    }
+
     .svg-curve-red {
       fill: none;
       stroke: var(--ed-red);
       stroke-width: 3;
       stroke-linecap: round;
       stroke-linejoin: round;
+    }
+
+    .svg-curve-dashed-red {
+      fill: none;
+      stroke: var(--ed-red);
+      stroke-width: 2.8;
+      stroke-dasharray: 7 5;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+    }
+
+    .svg-leader-red {
+      stroke: var(--ed-red);
+      stroke-width: 1.3;
+      opacity: 0.75;
+    }
+
+    .svg-leader-teal {
+      stroke: var(--ed-teal);
+      stroke-width: 1.3;
+      opacity: 0.75;
+    }
+
+    .svg-leader-amber {
+      stroke: var(--ed-amber);
+      stroke-width: 1.3;
+      opacity: 0.75;
     }
 
     .svg-area-red {
@@ -631,10 +697,16 @@ article {
       font-weight: 700;
     }
 
+    text.svg-annot-ink {
+      fill: var(--ed-ink) !important;
+      font-size: 12.5px;
+      font-weight: 700;
+    }
+
     text.svg-annot-muted {
       fill: var(--ed-muted) !important;
       font-size: 11.5px;
-      font-weight: 600;
+      font-weight: 500;
     }
 
     .svg-callout-box {
@@ -643,11 +715,174 @@ article {
       stroke-width: 1;
     }
 
+    .svg-callout-box-teal {
+      fill: var(--ed-surface);
+      stroke: var(--ed-teal-border);
+      stroke-width: 1;
+    }
+
     .svg-callout-box-amber {
       fill: var(--ed-surface);
       stroke: var(--ed-border-strong);
       stroke-width: 1;
     }
+  }
+}
+
+.ed-stage-notes {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.85rem;
+  margin-top: 0.9rem;
+
+  .ed-stage-note {
+    padding: 0.85rem 1rem;
+    border-radius: 10px;
+    background: var(--ed-paper);
+    border: 1px solid var(--ed-border);
+    border-top: 3px solid var(--ed-teal);
+
+    &.is-red {
+      border-top-color: var(--ed-red);
+    }
+
+    .ed-stage-kicker {
+      display: block;
+      font-family: var(--codeFont);
+      font-size: 0.71rem;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: var(--ed-teal);
+      margin-bottom: 0.28rem;
+    }
+
+    &.is-red .ed-stage-kicker {
+      color: var(--ed-red);
+    }
+
+    .ed-stage-heading {
+      font-family: var(--headerFont);
+      font-size: 0.94rem;
+      font-weight: 700;
+      color: var(--ed-ink);
+      margin: 0 0 0.35rem;
+      line-height: 1.42;
+    }
+
+    p {
+      margin: 0;
+      font-size: 0.83rem;
+      line-height: 1.68;
+      color: var(--ed-muted);
+    }
+  }
+}
+
+.ed-chart-legend .ed-legend-swatch {
+  &.is-dashed-red {
+    background: repeating-linear-gradient(
+      90deg,
+      var(--ed-red) 0 6px,
+      transparent 6px 10px
+    );
+  }
+
+  &.is-dotted-amber {
+    background: repeating-linear-gradient(
+      90deg,
+      var(--ed-amber) 0 3px,
+      transparent 3px 6px
+    );
+  }
+}
+
+.ed-tag-strip {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.38rem;
+  margin-bottom: 0.72rem;
+
+  .ed-mini-tag {
+    font-family: var(--codeFont);
+    font-size: 0.71rem;
+    font-weight: 600;
+    padding: 0.16rem 0.5rem;
+    border-radius: 6px;
+    color: var(--ed-teal);
+    background: var(--ed-teal-soft);
+    border: 1px solid var(--ed-teal-border);
+
+    &.is-red {
+      color: var(--ed-red);
+      background: var(--ed-red-soft);
+      border-color: var(--ed-red-border);
+    }
+  }
+}
+
+.ed-stat-pair {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.5rem;
+  margin-top: 0.5rem;
+
+  .ed-stat-box {
+    padding: 0.5rem 0.56rem;
+    border-radius: 7px;
+    background: var(--ed-paper);
+    border: 1px solid var(--ed-teal-border);
+
+    .ed-stat-label {
+      font-size: 0.72rem;
+      color: var(--ed-muted);
+      line-height: 1.35;
+    }
+
+    .ed-stat-val {
+      margin-top: 0.18rem;
+      font-family: var(--codeFont);
+      font-size: 0.84rem;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      white-space: nowrap;
+      color: var(--ed-teal);
+      line-height: 1.3;
+    }
+
+    .ed-stat-sub {
+      margin-top: 0.12rem;
+      font-family: var(--codeFont);
+      font-size: 0.68rem;
+      color: var(--ed-muted);
+    }
+  }
+}
+
+.ed-series-nav {
+  margin: 1.75rem 0 2.1rem;
+  padding: 0.95rem 1.15rem;
+  border-radius: 12px;
+  background: var(--ed-surface);
+  border: 1px solid var(--ed-border-strong);
+  border-left: 3.5px solid var(--ed-teal);
+  box-shadow: var(--ed-shadow-sm);
+
+  .ed-series-kicker {
+    font-family: var(--codeFont);
+    font-size: 0.72rem;
+    font-weight: 700;
+    letter-spacing: 0.07em;
+    text-transform: uppercase;
+    color: var(--ed-teal);
+    margin-bottom: 0.35rem;
+  }
+
+  p {
+    margin: 0;
+    font-size: 0.92rem;
+    line-height: 1.72;
+    color: var(--ed-ink-body);
   }
 }
 
@@ -874,6 +1109,20 @@ article {
           color: var(--ed-red);
           margin-right: 0.45rem;
         }
+      }
+    }
+
+    .ed-quiz-sublist {
+      margin: 0.65rem 0 0;
+      padding-left: 1.25rem;
+      display: flex;
+      flex-direction: column;
+      gap: 0.42rem;
+
+      li {
+        font-size: 0.93rem;
+        line-height: 1.75;
+        color: var(--ed-ink-body);
       }
     }
   }
@@ -1367,6 +1616,11 @@ a.ed-featured-card.internal {
       color 0.18s ease,
       transform 0.18s ease;
   }
+}
+
+a.ed-featured-card + a.ed-featured-card,
+a.ed-featured-card.internal + a.ed-featured-card.internal {
+  margin-top: 1.15rem;
 }
 
 // Module 3: 2x2 Editorial Bento Matrix
@@ -1989,8 +2243,18 @@ a.ed-proj-mini-card.external {
   }
 }
 
+@media all and (max-width: 800px) {
+  .explorer.collapsed > .explorer-content,
+  .explorer.collapsed > .explorer-content * {
+    visibility: hidden !important;
+    pointer-events: none !important;
+  }
+}
+
 @media all and (max-width: 720px) {
   .ed-arch-grid,
+  .ed-stage-notes,
+  .ed-stat-pair,
   .editorial-compare,
   .editorial-checklist .ed-check-branches,
   a.ed-featured-card,
