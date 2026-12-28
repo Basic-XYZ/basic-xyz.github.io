@@ -1,6 +1,6 @@
 ---
 title: Basic-XYZ
-date: 2026-12-25
+date: 2026-12-28
 description: Baku 的个人出版物与公开工作台：认知拓展连载、Agent 踩坑录、开源项目与长期公开写作。
 cssclasses:
   - home-page
@@ -20,7 +20,7 @@ cssclasses:
       <span class="ed-chip">中文工作流</span>
     </div>
     <div class="ed-masthead-actions">
-      <a class="ed-btn-primary internal" href="./cognitive/legibility-vs-metis">阅读最新认知拓展 →</a>
+      <a class="ed-btn-primary internal" href="./cognitive/token-growth-paradox">阅读最新认知拓展 →</a>
       <a class="ed-btn-secondary" href="https://github.com/Basic-XYZ" target="_blank" rel="noopener">GitHub @Basic-XYZ</a>
       <a class="ed-btn-secondary" href="/index.xml" data-router-ignore="true" target="_blank" rel="noopener">RSS 订阅</a>
     </div>
@@ -59,19 +59,19 @@ cssclasses:
 
 ## 正在连载
 
-<a class="ed-featured-card internal" href="./cognitive/legibility-vs-metis">
+<a class="ed-featured-card internal" href="./cognitive/token-growth-paradox">
   <div class="ed-featured-media">
-    <img src="./assets/legibility-vs-metis/hero-legibility-metis.webp" alt="把混乱变成机器可检的规范，为什么常常先变好、后变脆？" loading="eager" />
+    <img src="./assets/token-growth-paradox/hero-token-growth-paradox.webp" alt="每天烧掉六七亿 Token，为什么产出暴涨，自己却感觉没成长？" loading="eager" />
   </div>
   <div class="ed-featured-body">
     <div class="ed-featured-kicker-row">
-      <span class="ed-featured-kicker">COGNITIVE LAB · ISSUE 02</span>
+      <span class="ed-featured-kicker">COGNITIVE LAB · ISSUE 03</span>
       <span class="ed-pill is-red">认知拓展</span>
     </div>
-    <div class="ed-featured-title">把混乱变成机器可检的规范，为什么常常先变好、后变脆？</div>
-    <p class="ed-featured-excerpt">可读性简化是一次有损压缩——从普鲁士科学林业与 WHO 手术核查表的正反证据出发，拆解「先变好、后变脆」的两阶段陷阱、封闭硬不变量与开放高变语境的分水岭，以及 15 秒双问自查动作。</p>
+    <div class="ed-featured-title">每天烧掉六七亿 Token，为什么产出暴涨，自己却感觉没成长？</div>
+    <p class="ed-featured-excerpt">每天消耗数亿 Token、产出翻倍却心里发虚，根源在于把「预测–误差反馈环」全盘外包进了 Agent 上下文——拆解表现–学习分离与自动化悖论的双重机制、无益与合意困难的分水岭，以及人机非对称外包与 90/10 算力调向动作。</p>
     <div class="ed-featured-footer">
-      <span class="ed-featured-tags">2026-12-25 · 机制拆解 + 3 道迁移题</span>
+      <span class="ed-featured-tags">2026-12-28 · 机制拆解 + 3 道迁移题（含解析）</span>
       <span class="ed-featured-cta">进入本篇阅读 →</span>
     </div>
   </div>
@@ -83,7 +83,7 @@ cssclasses:
   <a class="ed-bento-card is-red internal" href="./cognitive/">
     <div class="ed-bento-top">
       <span class="ed-bento-num">01</span>
-      <span class="ed-status-tag is-red">2 篇已发</span>
+      <span class="ed-status-tag is-red">3 篇已发</span>
     </div>
     <div class="ed-bento-titles">
       <span class="ed-bento-title">认知拓展</span>
@@ -165,6 +165,12 @@ cssclasses:
 ## 最新公开动态
 
 <ul class="ed-dispatch-list">
+  <li class="ed-dispatch-item">
+    <time class="ed-dispatch-date" datetime="2026-12-28">2026-12-28</time>
+    <span class="ed-pill is-red">认知拓展</span>
+    <a class="ed-dispatch-title internal" href="./cognitive/token-growth-paradox">每天烧掉六七亿 Token，为什么产出暴涨，自己却感觉没成长？</a>
+    <span class="ed-dispatch-arrow" aria-hidden="true">→</span>
+  </li>
   <li class="ed-dispatch-item">
     <time class="ed-dispatch-date" datetime="2026-12-25">2026-12-25</time>
     <span class="ed-pill is-red">认知拓展</span>

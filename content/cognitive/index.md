@@ -1,6 +1,6 @@
 ---
 title: 认知拓展
-date: 2026-12-25
+date: 2026-12-28
 description: 基于 /baku-cognitive-expander 与维果茨基「最近发展区（ZPD）」长期坚持的独立判断盲区训练专栏。
 cssclasses:
   - section-index
@@ -30,9 +30,27 @@ cssclasses:
 
 ## 已发布篇目
 
+<a class="ed-featured-card internal" href="../cognitive/token-growth-paradox">
+  <div class="ed-featured-media">
+    <img src="../assets/token-growth-paradox/hero-token-growth-paradox.webp" alt="每天烧掉六七亿 Token，为什么产出暴涨，自己却感觉没成长？" loading="eager" />
+  </div>
+  <div class="ed-featured-body">
+    <div class="ed-featured-kicker-row">
+      <span class="ed-featured-kicker">ISSUE 03 · 2026-12-28</span>
+      <span class="ed-pill is-amber">自动化悖论 · 合意困难</span>
+    </div>
+    <div class="ed-featured-title">每天烧掉六七亿 Token，为什么产出暴涨，自己却感觉没成长？</div>
+    <p class="ed-featured-excerpt">每天消耗数亿 Token、产出翻倍却心里发虚，根源在于把「预测–误差反馈环」全盘外包进了 Agent 上下文——拆解表现–学习分离与自动化悖论的双重机制、无益与合意困难的分水岭，以及人机非对称外包与 90/10 算力调向动作。</p>
+    <div class="ed-featured-footer">
+      <span class="ed-featured-tags">机制拆解 · 3 张图解 · 3 道迁移题（含解析）</span>
+      <span class="ed-featured-cta">进入本篇阅读 →</span>
+    </div>
+  </div>
+</a>
+
 <a class="ed-featured-card internal" href="../cognitive/legibility-vs-metis">
   <div class="ed-featured-media">
-    <img src="../assets/legibility-vs-metis/hero-legibility-metis.webp" alt="把混乱变成机器可检的规范，为什么常常先变好、后变脆？" loading="eager" />
+    <img src="../assets/legibility-vs-metis/hero-legibility-metis.webp" alt="把混乱变成机器可检的规范，为什么常常先变好、后变脆？" loading="lazy" />
   </div>
   <div class="ed-featured-body">
     <div class="ed-featured-kicker-row">
