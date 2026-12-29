@@ -19,7 +19,7 @@ export const sharedPageComponents: SharedLayout = {
       gap: "0.75rem",
     }),
   ],
-  afterBody: [],
+  afterBody: [Component.BackToTop()],
   footer: Component.Footer({
     links: {
       GitHub: "https://github.com/Basic-XYZ",
