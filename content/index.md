@@ -1,6 +1,6 @@
 ---
 title: Basic-XYZ
-date: 2026-12-28
+date: 2026-12-29
 description: 认知拓展长文连载、AI 工程研读文库与开源项目归档。
 cssclasses:
   - home-page
@@ -8,27 +8,27 @@ cssclasses:
 
 <div class="pub-edition-bar">
   <span>COGNITIVE LAB · READING ARCHIVE · OPEN SOURCE</span>
-  <span><span class="pub-edition-issue">ISSUE 03</span> · 62 篇归档</span>
+  <span><span class="pub-edition-issue">ISSUE 04</span> · 63 篇归档</span>
 </div>
 
-<a class="pub-lead internal" href="./cognitive/token-growth-paradox">
+<a class="pub-lead internal" href="./cognitive/unobtrusive-triangulation">
   <div class="pub-lead-plate">
     <div class="pub-lead-media">
-      <img src="./assets/token-growth-paradox/hero-token-growth-paradox.webp" alt="每天烧掉六七亿 Token，为什么产出暴涨，自己却感觉没成长？" loading="eager" />
+      <img src="./assets/unobtrusive-triangulation/hero-unobtrusive-triangulation.webp" alt="都说要做「正交验证」，为什么换了方法还是一起被骗？" loading="eager" />
     </div>
     <div class="pub-lead-caption">
-      <span>COGNITIVE LAB · ISSUE 03</span>
+      <span>COGNITIVE LAB · ISSUE 04</span>
       <span>机制拆解 + 3 道迁移题</span>
     </div>
   </div>
   <div class="pub-lead-body">
     <div>
       <div class="pub-lead-kicker">FEATURED ESSAY · 最新刊发</div>
-      <div class="pub-lead-title">每天烧掉六七亿 Token，为什么产出暴涨，自己却感觉没成长？</div>
-      <p class="pub-lead-excerpt">每天消耗数亿 Token、产出翻倍却心里发虚，根源在于把「预测–误差反馈环」全盘外包进了 Agent 上下文——拆解表现–学习分离与自动化悖论的双重机制、无益与合意困难的分水岭，以及人机非对称外包与 90/10 算力调向动作。</p>
+      <div class="pub-lead-title">都说要做「正交验证」，为什么换了方法还是一起被骗？</div>
+      <p class="pub-lead-excerpt">换了执行主体与形式外壳，两路核验背地里仍可能共享同一种失真机制——承接 Issue 01「共因失效」，从共同方法偏差、观察者反应性与芝加哥博物馆地砖实证出发，给出「正交通道两步构造法」与三角验证防翻车边界。</p>
     </div>
     <div class="pub-lead-foot">
-      <span class="pub-lead-meta">2026-12-28 · 自动化悖论 / 合意困难</span>
+      <span class="pub-lead-meta">2026-12-29 · 共同方法偏差 / 非介入式测量</span>
       <span class="pub-lead-cta">阅读全文 →</span>
     </div>
   </div>
@@ -36,7 +36,7 @@ cssclasses:
 
 <div class="pub-section-head">
   <h2>认知拓展 · COGNITIVE LAB</h2>
-  <a class="pub-section-more internal" href="./cognitive/">全部 3 篇 →</a>
+  <a class="pub-section-more internal" href="./cognitive/">全部 4 篇 →</a>
 </div>
 
 <div class="pub-gallery-grid is-featured-trio">

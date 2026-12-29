@@ -1,6 +1,6 @@
 ---
 title: 认知拓展
-date: 2026-12-28
+date: 2026-12-29
 description: 基于最近发展区（ZPD）的独立判断盲区训练专栏。
 cssclasses:
   - section-index
@@ -12,9 +12,28 @@ cssclasses:
 </div>
 
 <div class="pub-issue-stack">
+  <a class="pub-issue-row internal" href="../cognitive/unobtrusive-triangulation">
+    <div class="pub-issue-media">
+      <img src="../assets/unobtrusive-triangulation/hero-unobtrusive-triangulation.webp" alt="都说要做「正交验证」，为什么换了方法还是一起被骗？" loading="eager" />
+    </div>
+    <div class="pub-issue-body">
+      <div class="pub-issue-meta-top">
+        <span class="pub-issue-num">ISSUE 04</span>
+        <span>2026-12-29</span>
+        <span>共同方法偏差 · 非介入式测量</span>
+      </div>
+      <div class="pub-issue-title">都说要做「正交验证」，为什么换了方法还是一起被骗？</div>
+      <p class="pub-issue-excerpt">换了调研机构、换了访谈形式，甚至分别做了审码与单测，为何还是两路一起翻车？承接 Issue 01「共因失效」，拆解共同方法偏差与观察者反应性如何制造伪正交，并用非介入式副产品与直接观测构造误差互补的三角验证。</p>
+      <div class="pub-issue-foot">
+        <span class="pub-issue-tags">机制拆解 · 3 张图解 · 3 道迁移题（含解析）</span>
+        <span class="pub-issue-cta">阅读全文 →</span>
+      </div>
+    </div>
+  </a>
+
   <a class="pub-issue-row internal" href="../cognitive/token-growth-paradox">
     <div class="pub-issue-media">
-      <img src="../assets/token-growth-paradox/hero-token-growth-paradox.webp" alt="每天烧掉六七亿 Token，为什么产出暴涨，自己却感觉没成长？" loading="eager" />
+      <img src="../assets/token-growth-paradox/hero-token-growth-paradox.webp" alt="每天烧掉六七亿 Token，为什么产出暴涨，自己却感觉没成长？" loading="lazy" />
     </div>
     <div class="pub-issue-body">
       <div class="pub-issue-meta-top">
