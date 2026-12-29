@@ -23,6 +23,8 @@ interface RenderComponents {
 }
 
 const headerRegex = new RegExp(/h[1-6]/)
+const BUILD_ASSET_VERSION = Date.now().toString(36)
+
 export function pageResources(
   baseDir: FullSlug | RelativeURL,
   staticResources: StaticResources,
@@ -33,13 +35,13 @@ export function pageResources(
   const resources: StaticResources = {
     css: [
       {
-        content: joinSegments(baseDir, "index.css"),
+        content: `${joinSegments(baseDir, "index.css")}?v=${BUILD_ASSET_VERSION}`,
       },
       ...staticResources.css,
     ],
     js: [
       {
-        src: joinSegments(baseDir, "prescript.js"),
+        src: `${joinSegments(baseDir, "prescript.js")}?v=${BUILD_ASSET_VERSION}`,
         loadTime: "beforeDOMReady",
         contentType: "external",
       },
@@ -55,7 +57,7 @@ export function pageResources(
   }
 
   resources.js.push({
-    src: joinSegments(baseDir, "postscript.js"),
+    src: `${joinSegments(baseDir, "postscript.js")}?v=${BUILD_ASSET_VERSION}`,
     loadTime: "afterDOMReady",
     moduleType: "module",
     contentType: "external",
