@@ -12,6 +12,7 @@ interface NavItem {
 const NAV_ITEMS: NavItem[] = [
   { label: "首页", slug: "index" as FullSlug },
   { label: "认知拓展", slug: "cognitive/index" as FullSlug, matchPrefix: "cognitive" },
+  { label: "研读文库", slug: "reading/index" as FullSlug, matchPrefix: "reading" },
   { label: "开源项目", slug: "projects/index" as FullSlug, matchPrefix: "projects" },
 ]
 
@@ -119,19 +120,30 @@ PublicationNav.css = `
 
 @media all and (max-width: 720px) {
   .pub-nav-bar {
-    gap: 1rem;
+    display: contents;
   }
 
   .pub-brand {
-    font-size: 1.12rem;
+    order: 1;
+    font-size: 1.15rem;
   }
 
   .pub-nav-links {
-    gap: 0.95rem;
+    order: 3;
+    flex-basis: 100%;
+    gap: 1.15rem;
+    padding-top: 0.55rem;
+    border-top: 1px solid var(--ed-border);
+    overflow-x: auto;
+    scrollbar-width: none;
+  }
+
+  .pub-nav-links::-webkit-scrollbar {
+    display: none;
   }
 
   .pub-nav-link {
-    font-size: 0.85rem;
+    font-size: 0.86rem;
   }
 }
 `
