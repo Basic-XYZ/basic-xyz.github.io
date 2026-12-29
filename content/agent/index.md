@@ -1,5 +1,6 @@
 ---
 title: Agent 踩坑录
+draft: true
 date: 2026-12-24
 description: 面向 Codex、Claude Code 与 Antigravity 的 Agent 工程落地、Skill 设计、评测验证与真实排障复盘。
 cssclasses:

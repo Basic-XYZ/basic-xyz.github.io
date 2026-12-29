@@ -1,10 +1,24 @@
 import { PageLayout, SharedLayout } from "./quartz/cfg"
 import * as Component from "./quartz/components"
 
+const isArticlePage = (page: { fileData: { slug?: string } }) => {
+  const slug = page.fileData.slug ?? ""
+  return slug !== "index" && !slug.endsWith("/index")
+}
+
 // components shared across all pages
 export const sharedPageComponents: SharedLayout = {
   head: Component.Head(),
-  header: [],
+  header: [
+    Component.PublicationNav(),
+    Component.Flex({
+      components: [
+        { Component: Component.Search() },
+        { Component: Component.Darkmode() },
+      ],
+      gap: "0.75rem",
+    }),
+  ],
   afterBody: [],
   footer: Component.Footer({
     links: {
@@ -14,100 +28,48 @@ export const sharedPageComponents: SharedLayout = {
   }),
 }
 
-const explorerSortFn = (a: { isFolder: boolean; slugSegment: string; displayName: string }, b: { isFolder: boolean; slugSegment: string; displayName: string }) => {
-  const folderOrder: Record<string, number> = {
-    cognitive: 1,
-    agent: 2,
-    projects: 3,
-    notes: 4,
-  }
-
-  if (a.isFolder && b.isFolder) {
-    const orderA = folderOrder[a.slugSegment] ?? 99
-    const orderB = folderOrder[b.slugSegment] ?? 99
-    if (orderA !== orderB) {
-      return orderA - orderB
-    }
-    return a.displayName.localeCompare(b.displayName, "zh-CN", {
-      numeric: true,
-      sensitivity: "base",
-    })
-  }
-
-  if (!a.isFolder && !b.isFolder) {
-    return a.displayName.localeCompare(b.displayName, "zh-CN", {
-      numeric: true,
-      sensitivity: "base",
-    })
-  }
-
-  return a.isFolder ? -1 : 1
-}
-
-// components for pages that display a single page (e.g. a single note)
+// components for pages that display a single page (e.g. homepage or an essay)
 export const defaultContentPageLayout: PageLayout = {
   beforeBody: [
     Component.ConditionalRender({
-      component: Component.Breadcrumbs(),
-      condition: (page) => page.fileData.slug !== "index",
+      component: Component.Breadcrumbs({
+        rootName: "首页",
+        spacerSymbol: "/",
+        showCurrentPage: false,
+      }),
+      condition: isArticlePage,
     }),
     Component.ConditionalRender({
       component: Component.ArticleTitle(),
-      condition: (page) => page.fileData.slug !== "index",
+      condition: isArticlePage,
     }),
     Component.ConditionalRender({
-      component: Component.ContentMeta(),
-      condition: (page) => page.fileData.slug !== "index",
+      component: Component.ContentMeta({
+        showComma: false,
+      }),
+      condition: isArticlePage,
     }),
     Component.ConditionalRender({
       component: Component.TagList(),
-      condition: (page) => page.fileData.slug !== "index",
+      condition: isArticlePage,
     }),
   ],
-  left: [
-    Component.PageTitle(),
-    Component.MobileOnly(Component.Spacer()),
-    Component.Flex({
-      components: [
-        {
-          Component: Component.Search(),
-          grow: true,
-        },
-        { Component: Component.Darkmode() },
-        { Component: Component.ReaderMode() },
-      ],
-    }),
-    Component.Explorer({
-      folderDefaultState: "open",
-      sortFn: explorerSortFn,
-    }),
-  ],
+  left: [],
   right: [
-    Component.Graph(),
-    Component.DesktopOnly(Component.TableOfContents()),
-    Component.Backlinks(),
+    Component.ConditionalRender({
+      component: Component.DesktopOnly(Component.TableOfContents()),
+      condition: isArticlePage,
+    }),
+    Component.ConditionalRender({
+      component: Component.Backlinks(),
+      condition: isArticlePage,
+    }),
   ],
 }
 
 // components for pages that display lists of pages (e.g. tags or folders)
 export const defaultListPageLayout: PageLayout = {
-  beforeBody: [Component.Breadcrumbs(), Component.ArticleTitle()],
-  left: [
-    Component.PageTitle(),
-    Component.MobileOnly(Component.Spacer()),
-    Component.Flex({
-      components: [
-        {
-          Component: Component.Search(),
-          grow: true,
-        },
-        { Component: Component.Darkmode() },
-      ],
-    }),
-    Component.Explorer({
-      folderDefaultState: "open",
-      sortFn: explorerSortFn,
-    }),
-  ],
-  right: [Component.Graph(), Component.Backlinks()],
+  beforeBody: [Component.ArticleTitle()],
+  left: [],
+  right: [],
 }

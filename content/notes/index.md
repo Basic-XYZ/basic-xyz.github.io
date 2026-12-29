@@ -1,5 +1,6 @@
 ---
 title: 笔记与随笔
+draft: true
 date: 2026-12-24
 aliases:
   - essays/index
