@@ -14,5 +14,5 @@ npx quartz build --serve
 
 ## 部署
 
-- **GitHub Pages**：推送至 `v4` 分支自动触发 `.github/workflows/deploy.yml` 构建并发布 `public/`。
+- **GitHub Pages**：推送至 `main` 分支自动触发 `.github/workflows/deploy.yml` 构建并发布 `public/`。
 - **Cloudflare Pages**：构建命令 `npx quartz build`，构建输出目录 `public`。
