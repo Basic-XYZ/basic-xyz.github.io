@@ -1183,6 +1183,77 @@ a.dk-rail-item.external {
   transition: color 0.18s ease;
 }
 
+a.dk-rail-feature,
+a.dk-rail-feature.internal {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  text-decoration: none;
+  color: inherit;
+
+  &:hover {
+    .dk-rail-feature-title {
+      color: var(--ed-accent);
+    }
+
+    .dk-rail-feature-thumb img {
+      transform: scale(1.03);
+      filter: none;
+    }
+  }
+}
+
+.dk-rail-feature-thumb {
+  width: 100%;
+  aspect-ratio: 16 / 10;
+  border-radius: 4px;
+  overflow: hidden;
+  background: var(--ed-img-bg);
+  line-height: 0;
+  margin-bottom: 0.15rem;
+
+  img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    margin: 0;
+    border-radius: 0;
+    object-fit: cover;
+    transition:
+      transform 0.28s cubic-bezier(0.22, 1, 0.36, 1),
+      filter 0.24s ease;
+  }
+}
+
+.dk-rail-feature-meta {
+  font-family: var(--codeFont);
+  font-size: 0.72rem;
+  letter-spacing: 0.04em;
+  color: var(--ed-accent);
+  font-weight: 600;
+}
+
+.dk-rail-feature-title {
+  font-family: var(--headerFont);
+  font-size: 0.96rem;
+  font-weight: 700;
+  line-height: 1.46;
+  color: var(--ed-ink);
+  transition: color 0.18s ease;
+}
+
+.dk-rail-feature-dek {
+  font-size: 0.81rem;
+  line-height: 1.62;
+  color: var(--ed-muted);
+}
+
+:root[saved-theme="dark"] {
+  .dk-rail-feature-thumb img {
+    filter: brightness(0.94) contrast(1.03);
+  }
+}
+
 // ============================================================================
 // 4. Section Index Pages (Cognitive Lab, Reading Gallery & Open Source)
 // ============================================================================
@@ -1955,6 +2026,13 @@ a.pub-gallery-card.internal {
   background: var(--ed-surface);
   border: 1px solid var(--ed-border);
 
+  &.is-foundation {
+    margin-top: 0.2rem;
+    background: var(--ed-surface-alt);
+    border-style: dashed;
+    border-color: var(--ed-teal-border);
+  }
+
   .ed-node-label {
     font-size: 0.85rem;
     font-weight: 600;
@@ -1987,9 +2065,272 @@ a.pub-gallery-card.internal {
   height: 18px;
   color: var(--ed-muted);
 
+  &.is-friction {
+    color: var(--ed-red);
+    opacity: 0.75;
+  }
+
   svg {
     display: block;
     overflow: visible;
+  }
+}
+
+// 2x2 Practice Decision Matrix (Half-Life x Reversibility)
+.ed-matrix-shell {
+  display: flex;
+  flex-direction: column;
+  gap: 0.65rem;
+}
+
+.ed-matrix-axis-top {
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.42rem 0.75rem 0.42rem 2.35rem;
+  border-radius: 2px;
+  background: var(--ed-paper);
+  border: 1px solid var(--ed-border);
+  font-family: var(--codeFont);
+  font-size: 0.72rem;
+  color: var(--ed-muted);
+
+  .ed-axis-end {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.35rem;
+    font-weight: 600;
+    color: var(--ed-ink-body);
+
+    &.is-left {
+      justify-self: start;
+    }
+
+    &.is-right {
+      justify-self: end;
+    }
+  }
+
+  .ed-axis-center {
+    font-size: 0.7rem;
+    letter-spacing: 0.04em;
+    color: var(--ed-muted);
+    white-space: nowrap;
+  }
+}
+
+.ed-matrix-body {
+  display: grid;
+  grid-template-columns: 28px minmax(0, 1fr);
+  gap: 0.6rem;
+  align-items: stretch;
+}
+
+.ed-matrix-axis-side {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0.5rem 0;
+  border-radius: 2px;
+  background: var(--ed-paper);
+  border: 1px solid var(--ed-border);
+  font-family: var(--codeFont);
+  font-size: 0.69rem;
+  font-weight: 600;
+  color: var(--ed-muted);
+
+  .ed-axis-v-end {
+    display: inline-flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.24rem;
+
+    &.is-top {
+      color: var(--ed-teal);
+    }
+
+    svg {
+      display: block;
+      flex-shrink: 0;
+    }
+  }
+
+  .ed-axis-v-label {
+    writing-mode: vertical-rl;
+    letter-spacing: 0.08em;
+    line-height: 1;
+  }
+
+  .ed-axis-v-line {
+    width: 1px;
+    flex: 1;
+    margin: 0.45rem 0;
+    background: var(--ed-border-strong);
+  }
+}
+
+.ed-matrix-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.75rem;
+}
+
+.ed-matrix-cell {
+  display: flex;
+  flex-direction: column;
+  gap: 0.45rem;
+  padding: 0.9rem 0.95rem;
+  border-radius: 2px;
+  background: var(--ed-paper);
+  border: 1px solid var(--ed-border);
+  border-top: 2.5px solid var(--ed-border-strong);
+  min-width: 0;
+
+  &.is-teal-guard {
+    border-top-color: var(--ed-teal);
+  }
+
+  &.is-teal-sprint {
+    border-top-color: var(--ed-accent);
+  }
+
+  &.is-red-warn {
+    border-top-color: var(--ed-red);
+  }
+
+  &.is-muted-cut {
+    border-top-color: var(--ed-muted);
+  }
+
+  .ed-matrix-meta {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.35rem;
+  }
+
+  .ed-matrix-coord {
+    font-family: var(--codeFont);
+    font-size: 0.69rem;
+    font-weight: 600;
+    letter-spacing: 0.02em;
+    color: var(--ed-muted);
+  }
+
+  .ed-matrix-badge {
+    font-family: var(--codeFont);
+    font-size: 0.68rem;
+    font-weight: 600;
+    padding: 0.12rem 0.42rem;
+    border-radius: 2px;
+    white-space: nowrap;
+
+    &.is-teal {
+      color: var(--ed-teal);
+      background: var(--ed-teal-soft);
+      border: 1px solid var(--ed-teal-border);
+    }
+
+    &.is-red {
+      color: var(--ed-red);
+      background: var(--ed-red-soft);
+      border: 1px solid var(--ed-red-border);
+    }
+
+    &.is-muted {
+      color: var(--ed-muted);
+      background: var(--ed-surface-alt);
+      border: 1px solid var(--ed-border-strong);
+    }
+  }
+
+  .ed-matrix-title {
+    font-family: var(--headerFont);
+    font-size: 0.94rem;
+    font-weight: 700;
+    line-height: 1.4;
+    color: var(--ed-ink);
+  }
+
+  ul {
+    margin: 0.05rem 0 0;
+    padding-left: 1.05rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.22rem;
+
+    li {
+      font-size: 0.81rem !important;
+      line-height: 1.55 !important;
+      color: var(--ed-ink-body);
+    }
+  }
+
+  .ed-matrix-rule {
+    margin-top: auto;
+    padding-top: 0.45rem;
+    border-top: 1px dashed var(--ed-border);
+    font-size: 0.77rem;
+    font-weight: 600;
+    line-height: 1.45;
+    color: var(--ed-muted);
+  }
+}
+
+// Year-End Ledger Checklist Items
+.ed-ledger-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.ed-ledger-item {
+  display: grid;
+  grid-template-columns: 34px minmax(0, 1fr);
+  gap: 0.85rem;
+  align-items: start;
+  padding: 0.9rem 1rem;
+  border-radius: 2px;
+  background: var(--ed-paper);
+  border: 1px solid var(--ed-border);
+
+  .ed-ledger-num {
+    width: 34px;
+    height: 34px;
+    border-radius: 2px;
+    background: var(--ed-teal-soft);
+    border: 1px solid var(--ed-teal-border);
+    color: var(--ed-teal);
+    font-family: var(--codeFont);
+    font-size: 0.78rem;
+    font-weight: 700;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+  }
+
+  .ed-ledger-body {
+    min-width: 0;
+  }
+
+  .ed-ledger-title {
+    font-family: var(--headerFont);
+    font-size: 0.96rem;
+    font-weight: 700;
+    line-height: 1.45;
+    color: var(--ed-ink);
+    margin-bottom: 0.3rem;
+  }
+
+  p {
+    margin: 0 !important;
+    font-size: 0.88rem !important;
+    line-height: 1.72 !important;
+    color: var(--ed-ink-body);
   }
 }
 
@@ -2814,11 +3155,57 @@ a.pub-gallery-card.internal {
   }
 
   .ed-arch-grid,
+  .ed-matrix-grid,
   .ed-stage-notes,
   .ed-stat-pair,
   .editorial-compare,
   .editorial-checklist .ed-check-branches {
     grid-template-columns: 1fr;
+  }
+
+  .ed-matrix-axis-top {
+    grid-template-columns: 1fr 1fr;
+    padding: 0.45rem 0.65rem;
+
+    .ed-axis-center {
+      display: none;
+    }
+  }
+
+  .ed-matrix-body {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .ed-matrix-axis-side {
+    flex-direction: row;
+    padding: 0.38rem 0.65rem;
+
+    .ed-axis-v-end {
+      flex-direction: row;
+      gap: 0.25rem;
+    }
+
+    .ed-axis-v-label {
+      writing-mode: horizontal-tb;
+    }
+
+    .ed-axis-v-line {
+      width: auto;
+      height: 1px;
+      margin: 0 0.65rem;
+    }
+  }
+
+  .ed-ledger-item {
+    grid-template-columns: 28px minmax(0, 1fr);
+    gap: 0.65rem;
+    padding: 0.8rem 0.85rem;
+
+    .ed-ledger-num {
+      width: 28px;
+      height: 28px;
+      font-size: 0.72rem;
+    }
   }
 
   .editorial-figure,

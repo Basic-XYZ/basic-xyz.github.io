@@ -1,7 +1,7 @@
 ---
 title: Baku
-date: 2026-12-29
-description: 认知拓展长文连载、AI 工程研读文库与开源项目归档。
+date: 2026-12-30
+description: 认知拓展长文连载、公开思考笔记、AI 工程研读文库与开源项目归档。
 cssclasses:
   - home-page
 ---
@@ -139,6 +139,20 @@ cssclasses:
       <div class="dk-rail-brand">Baku</div>
     </div>
     <div class="dk-rail-note">关于判断盲区、Agent 工程架构与第一性原理的长期笔记。</div>
+  </div>
+  <div class="dk-rail-block">
+    <div class="dk-rail-head">
+      <span>笔记与随笔</span>
+      <a class="internal" href="./notes/">全部 1 篇</a>
+    </div>
+    <a class="dk-rail-feature internal" href="./notes/2027-ai-cadence-strategy">
+      <div class="dk-rail-feature-thumb">
+        <img src="./assets/2027-ai-cadence/hero-flywheel-desk.webp" alt="模型不到 30 天一更的时代，2027 别把自己拆成三份工" loading="eager" />
+      </div>
+      <div class="dk-rail-feature-meta">NOTE 01 · 2026-12-30</div>
+      <div class="dk-rail-feature-title">模型不到 30 天一更的时代，2027 别把自己拆成三份工</div>
+      <div class="dk-rail-feature-dek">把主业真问题、高半衰期能力与副产品外部沉淀串成一条单向顺流。</div>
+    </a>
   </div>
   <div class="dk-rail-block">
     <div class="dk-rail-head">

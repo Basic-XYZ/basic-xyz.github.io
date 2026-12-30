@@ -1,46 +1,36 @@
 ---
 title: 笔记与随笔
-draft: true
-date: 2026-12-24
+date: 2026-12-30
 aliases:
   - essays/index
   - essays
-description: 日常读书笔记、跨界思考、随笔反思与面向社媒的公开长短稿。
+description: 日常观察、阶段复盘、跨年思考与适合公开分享的长短笔记。
 cssclasses:
   - section-index
 ---
 
-<section class="ed-section-banner is-amber">
-  <div class="ed-banner-kicker">NOTES &amp; ESSAYS · READING &amp; REFLECTIONS</div>
-  <p class="ed-banner-lead">整合日常读书笔记、跨界观察、阶段性随笔反思，以及适合同步转发到社媒的轻内容。相比「认知拓展」的严格 ZPD 训练框架，这里更松弛、更贴近真实阅读与思考的当下切片。</p>
-</section>
-
-## 内容切面
-
-<div class="ed-topic-grid is-three">
-  <div class="ed-topic-card">
-    <div class="ed-topic-head">
-      <span class="ed-topic-num">01 · READING</span>
-    </div>
-    <h3>读书与概念摘记</h3>
-    <p>留下真正改变过判断框架的书摘、论文笔记与可复用的心智模型。</p>
-  </div>
-  <div class="ed-topic-card">
-    <div class="ed-topic-head">
-      <span class="ed-topic-num">02 · ESSAYS</span>
-    </div>
-    <h3>随笔与阶段复盘</h3>
-    <p>脱离具体任务的零散观察、工作方式演化与长期个人反思。</p>
-  </div>
-  <div class="ed-topic-card">
-    <div class="ed-topic-head">
-      <span class="ed-topic-num">03 · SOCIAL</span>
-    </div>
-    <h3>公开长短稿</h3>
-    <p>面向外部读者、适合同步沉淀与转发交流的轻观点与实践记录。</p>
-  </div>
+<div class="pub-section-intro">
+  <div class="pub-section-kicker">Notes &amp; Essays · 笔记与随笔</div>
+  <p>收纳脱离单一任务的阶段思考、工作方式演化、读书摘记与面向外部读者的公开长短稿。相比「认知拓展」专栏偏严密的机制拆解与迁移测试，这里更贴近真实实践里的当下切片与长期记录。</p>
 </div>
 
-<div class="ed-empty-note">
-  <strong>栏目说明：</strong>原「随笔与反思」已整合归并至本栏目，既有旧路径会自动跳转至此；原首篇共因失效长文已独立迁入 <a class="internal" href="../cognitive/correlated-errors-condorcet">认知拓展专栏</a>。
+<div class="pub-issue-stack">
+  <a class="pub-issue-row internal" href="../notes/2027-ai-cadence-strategy">
+    <div class="pub-issue-media">
+      <img src="../assets/2027-ai-cadence/hero-flywheel-desk.webp" alt="模型不到 30 天一更的时代，2027 别把自己拆成三份工" loading="eager" />
+    </div>
+    <div class="pub-issue-body">
+      <div class="pub-issue-meta-top">
+        <span class="pub-issue-num">NOTE 01</span>
+        <span>2026-12-30</span>
+        <span>跨年思考 · 能力半衰期 · 个人系统</span>
+      </div>
+      <div class="pub-issue-title">模型不到 30 天一更的时代，2027 别把自己拆成三份工</div>
+      <p class="pub-issue-excerpt">年底最耗人的，不是同时想要主业站稳、能力进化与外部积累，而是把它们当成三份彼此独立的工来打。聊一条单向顺流的工作与沉淀结构，以及按半衰期与可逆性做取舍的 2027 实践账本。</p>
+      <div class="pub-issue-foot">
+        <span class="pub-issue-tags">2026→2027 跨年笔记 · 2 张社论插画 · 2 张关系图解</span>
+        <span class="pub-issue-cta">阅读全文 →</span>
+      </div>
+    </div>
+  </a>
 </div>
