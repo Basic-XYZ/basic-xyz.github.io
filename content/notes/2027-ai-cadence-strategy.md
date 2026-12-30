@@ -12,11 +12,11 @@ description: 2026→2027 跨年思考笔记：主流模型不到 30 天一更，
 
 <figure class="editorial-hero">
   <div class="editorial-hero-media">
-    <img src="../assets/2027-ai-cadence/hero-flywheel-desk.webp" alt="12月底傍晚室内书桌实景纪实摄影：冷调冬日暮色从左侧落地窗透入，与右前方磨砂黑金属台灯的暖色光形成冷暖层次；深灰木桌中央偏左摊开浅灰布面笔记本，纸页仅有一条干净手绘单向曲线，旁放哑光黑钢笔与深蓝陶瓷热茶杯，右后方浅景深中是一台半合的笔记本电脑与冬夜远景灯火" loading="eager" />
+    <img src="../assets/2027-ai-cadence/hero-flywheel-desk.webp" alt="现代 Risograph 孔版印刷概念插画：低饱和深雾青灰底色上，左侧翻飞的空白纸页与三条打结缠绕的炭黑虚线轨道构成喧嚣乱流，画面中偏左一名身穿深色风衣的极简人物稳步迈出纠缠轨道，踏上一条笔直斜向右上方延伸的哑光朱红陶橙色实心主道" loading="eager" />
   </div>
   <figcaption>
     <span class="ed-fig-tag">Note Plate 01</span>
-    <span>主业实战、长期判断力与公开沉淀，如果各自铺一张桌面，只会互相抢夺注意力；让三条线索汇入同一条主线，精力才开始产生复利。</span>
+    <span>主业实战、长期判断力与公开沉淀，如果各自缠成一团轨道，只会互相拉扯消耗；走出打结的乱流、踏上同一条单向主道，精力才开始产生复利。</span>
   </figcaption>
 </figure>
 
@@ -77,12 +77,12 @@ AI 把单点执行成本大幅压低之后，跨角色实践者反而拿到了�
 <figure class="editorial-figure">
   <div class="ed-fig-header">
     <span class="ed-fig-kicker">Note Plate 02 · 能力半衰期</span>
-    <span class="ed-fig-title">让风吹走 30 天消散的碎纸，留下真正压得住阵脚的硬家伙</span>
+    <span class="ed-fig-title">把 30 天消散的泡影与碎纸筛出去，只留能垒成台阶的硬基石</span>
   </div>
   <div class="ed-art-frame">
-    <img src="../assets/2027-ai-cadence/plate-halflife-filter.webp" alt="上午冷调自然光下的水磨石台面静物纪实摄影：画面左侧揉皱的便签纸与半透明描图纸被微风吹起、轻微失焦，右侧稳稳摆放着无刻度拉丝不锈钢游标卡尺、深灰玄武岩镇纸与深墨绿硬壳精装书，日光拉出清晰利落的投影" loading="lazy" />
+    <img src="../assets/2027-ai-cadence/plate-halflife-filter.webp" alt="与封面同源的现代 Risograph 孔版印刷概念插画：深雾青灰底色上，穿深色风衣的极简人物手扶一面倾斜的炭黑几何筛网，左上方涌来的空白纸片与虚线泡影触网后化作轻烟消散，穿过筛网落到右下方的则是深炭灰、灰白与哑光朱红陶橙色三块沉稳垒起的几何基石台阶" loading="lazy" />
   </div>
-  <figcaption><strong>半衰期对照：</strong>零散的模型技巧像窗边一阵风就能吹散的便签，热闹却留不住；问题定义、验收眼光与业务直觉，才像案头压得住阵脚的卡尺与石块，越用越称手。</figcaption>
+  <figcaption><strong>半衰期筛选：</strong>追新技巧像扑向筛网的碎纸与虚线泡影，热闹一阵便化成轻烟；问题定义、验收眼光与业务直觉，才像留在线框另一侧的硬基石，一块一块垒出稳固台阶。</figcaption>
 </figure>
 
 ### 重仓 2 个越老越值钱的方向
