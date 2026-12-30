@@ -42,7 +42,12 @@ const PublicationNav: QuartzComponent = ({ fileData, cfg, displayClass }: Quartz
       </a>
 
       <a class="pub-masthead" href={baseDir} aria-label={title}>
-        {title}
+        <span class="pub-masthead-row">
+          <span class="pub-masthead-wing" aria-hidden="true"></span>
+          <span class="pub-masthead-name">{title}</span>
+          <span class="pub-masthead-wing" aria-hidden="true"></span>
+        </span>
+        <span class="pub-masthead-sub">Essays, Reading &amp; Open Source</span>
       </a>
 
       <nav class="pub-nav-links" aria-label="主导航">
@@ -111,21 +116,62 @@ PublicationNav.css = `
   grid-column: 2;
   grid-row: 1;
   justify-self: center;
-  font-family: var(--artFont, "Instrument Serif", "Cormorant Garamond", Georgia, serif);
-  font-style: italic;
-  font-size: 2.15rem;
-  font-weight: 400;
-  line-height: 1;
-  letter-spacing: 0.03em;
+  display: inline-flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.34rem;
   color: var(--ed-ink);
   text-decoration: none;
   white-space: nowrap;
   transition: opacity 0.18s ease;
 }
 
+.pub-masthead-row {
+  display: inline-flex;
+  align-items: center;
+  gap: 1.15rem;
+}
+
+.pub-masthead-wing {
+  width: 56px;
+  height: 1px;
+  background: var(--ed-border-strong);
+  flex-shrink: 0;
+  transition: width 0.24s cubic-bezier(0.22, 1, 0.36, 1), background-color 0.18s ease;
+}
+
+.pub-masthead-name {
+  font-family: var(--artFont, "Instrument Serif", "Cormorant Garamond", Georgia, serif);
+  font-style: italic;
+  font-size: 2.35rem;
+  font-weight: 400;
+  line-height: 0.94;
+  letter-spacing: 0.06em;
+  padding-right: 0.06em;
+  color: var(--ed-ink);
+}
+
+.pub-masthead-sub {
+  font-family: var(--artFont, "Instrument Serif", "Cormorant Garamond", Georgia, serif);
+  font-style: italic;
+  font-size: 0.88rem;
+  font-weight: 400;
+  line-height: 1.1;
+  letter-spacing: 0.07em;
+  color: var(--ed-muted);
+}
+
 .pub-masthead:hover {
   color: var(--ed-ink);
-  opacity: 0.82;
+}
+
+.pub-masthead:hover .pub-masthead-wing {
+  width: 64px;
+  background: var(--ed-muted);
+}
+
+.pub-masthead:hover .pub-masthead-name {
+  opacity: 0.86;
 }
 
 .pub-nav-links {
@@ -187,7 +233,24 @@ PublicationNav.css = `
   .pub-masthead {
     grid-column: 2;
     justify-self: center;
-    font-size: 1.75rem;
+    gap: 0.22rem;
+  }
+
+  .pub-masthead-row {
+    gap: 0.7rem;
+  }
+
+  .pub-masthead-wing {
+    width: 24px;
+  }
+
+  .pub-masthead-name {
+    font-size: 1.85rem;
+  }
+
+  .pub-masthead-sub {
+    font-size: 0.74rem;
+    letter-spacing: 0.05em;
   }
 
   .pub-nav-links {
