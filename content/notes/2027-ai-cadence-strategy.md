@@ -12,11 +12,11 @@ description: 2026→2027 跨年思考笔记：主流模型不到 30 天一更，
 
 <figure class="editorial-hero">
   <div class="editorial-hero-media">
-    <img src="../assets/2027-ai-cadence/hero-flywheel-desk.webp" alt="现代 Risograph 孔版印刷概念插画：低饱和深雾青灰底色上，左侧翻飞的空白纸页与三条打结缠绕的炭黑虚线轨道构成喧嚣乱流，画面中偏左一名身穿深色风衣的极简人物稳步迈出纠缠轨道，踏上一条笔直斜向右上方延伸的哑光朱红陶橙色实心主道" loading="eager" />
+    <img src="../assets/2027-ai-cadence/hero-flywheel-desk.webp" alt="现代 Risograph 孔版印刷概念插画：深雾青灰底色左侧，穿深色风衣的人物被撕扯成三个半透明虚线分身，分别被拉向卡死的齿轮与对话气泡、翻飞撕页的空白日历与闪烁芯片、剧烈震荡的折线走势图与扩音喇叭；右侧同一人物的实心完整身影挣断身后三条虚线，手握极简圆规大步踏上哑光朱红陶橙色单一顺流主道" loading="eager" />
   </div>
   <figcaption>
     <span class="ed-fig-tag">Note Plate 01</span>
-    <span>主业实战、长期判断力与公开沉淀，如果各自缠成一团轨道，只会互相拉扯消耗；走出打结的乱流、踏上同一条单向主道，精力才开始产生复利。</span>
+    <span>把同一个人同时拉向协调齿轮、按月翻页的模型热点与起伏折线，只会撕碎精力；挣断三向拉扯、合回一个人握稳方向踏上单向主道，复利才开始滚动。</span>
   </figcaption>
 </figure>
 
@@ -77,12 +77,12 @@ AI 把单点执行成本大幅压低之后，跨角色实践者反而拿到了�
 <figure class="editorial-figure">
   <div class="ed-fig-header">
     <span class="ed-fig-kicker">Note Plate 02 · 能力半衰期</span>
-    <span class="ed-fig-title">把 30 天消散的泡影与碎纸筛出去，只留能垒成台阶的硬基石</span>
+    <span class="ed-fig-title">滤掉 30 天消散的咒语、通知与日历，留下验收圆规与判断天平</span>
   </div>
   <div class="ed-art-frame">
-    <img src="../assets/2027-ai-cadence/plate-halflife-filter.webp" alt="与封面同源的现代 Risograph 孔版印刷概念插画：深雾青灰底色上，穿深色风衣的极简人物手扶一面倾斜的炭黑几何筛网，左上方涌来的空白纸片与虚线泡影触网后化作轻烟消散，穿过筛网落到右下方的则是深炭灰、灰白与哑光朱红陶橙色三块沉稳垒起的几何基石台阶" loading="lazy" />
+    <img src="../assets/2027-ai-cadence/plate-halflife-filter.webp" alt="与封面同源的现代 Risograph 孔版印刷概念插画：深雾青灰底色中央是一座大型炭黑线框沙漏形半衰期滤器，风衣人物在左侧挥手拨开杂音；左上方涌入的空白对话气泡、碎裂魔法棒、带小红点的通知铃铛与撕碎日历页触网后化作轻烟消散；右下方穿过沙漏稳稳落地的，是哑光朱红与炭黑配色的建筑比例圆规叠加放大镜，以及一架配平的极简双盘天平" loading="lazy" />
   </div>
-  <figcaption><strong>半衰期筛选：</strong>追新技巧像扑向筛网的碎纸与虚线泡影，热闹一阵便化成轻烟；问题定义、验收眼光与业务直觉，才像留在线框另一侧的硬基石，一块一块垒出稳固台阶。</figcaption>
+  <figcaption><strong>半衰期筛选：</strong>对话气泡、提示词魔法棒、追新铃铛与按月翻过的日历，触到时间滤网便化成轻烟；真正穿过滤网沉稳留下的，是负责问题定义与验收的圆规放大镜，以及权衡止损与放大的业务天平。</figcaption>
 </figure>
 
 ### 重仓 2 个越老越值钱的方向
