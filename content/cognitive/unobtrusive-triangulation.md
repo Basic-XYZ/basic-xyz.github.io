@@ -12,11 +12,11 @@ description: 承接 Issue 01「共因失效」的进阶续篇：拆解共同方�
 
 <figure class="editorial-hero">
   <div class="editorial-hero-media">
-    <img src="../assets/unobtrusive-triangulation/hero-unobtrusive-triangulation.webp" alt="暖纸铜版画插图：古典博物馆展厅中央的小鸡孵化展台沐浴在暖光中，前方石板地砖上留下一片被无数双脚反复踩出的深重磨损痕迹，红木量尺与黄铜放大镜正指向这些不撒谎的物理脚印" loading="eager" />
+    <img src="../assets/unobtrusive-triangulation/hero-unobtrusive-triangulation.webp" alt="现代双色木刻版画插图：左侧是门面光鲜却空荡的餐厅前门与立牌，右侧是同一栋楼的后巷，堆满成箱空酒瓶、冒着热气的后厨排风管与指针大幅偏转的工业燃气表，以墨黑与鼠尾草绿套印、陶土橙红点出不撒谎的物理副产品" loading="eager" />
   </div>
   <figcaption>
     <span class="ed-fig-tag">Editorial Plate 01</span>
-    <span>展厅墙上挂着高雅的古典油画，问卷里的游客也常会顺手勾选“艺术展区”；但小鸡孵化展台前每六周就磨穿更换一次的地砖，留下的却是零反应性、不配合演戏的真实物理投票。</span>
+    <span>左侧光鲜的前门招牌与预约接待随时可以配合演戏；绕到右侧后巷，成箱空酒瓶、冒着热气的后厨排风口与剧烈偏转的燃气表指针，才是零反应性、极难单独伪造的物理副产品。</span>
   </figcaption>
 </figure>
 
