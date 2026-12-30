@@ -1129,6 +1129,37 @@ a.dk-feed-more-btn.internal {
   background: var(--ed-surface);
 }
 
+.dk-rail-identity {
+  display: flex;
+  align-items: center;
+  gap: 0.9rem;
+  margin-bottom: 0.85rem;
+}
+
+.dk-rail-exlibris {
+  width: 54px;
+  height: 54px;
+  border-radius: 11px;
+  overflow: hidden;
+  background: #000000;
+  border: 1px solid var(--ed-border-strong);
+  flex-shrink: 0;
+  line-height: 0;
+
+  img {
+    width: 100%;
+    height: 100%;
+    margin: 0;
+    border-radius: 0;
+    object-fit: cover;
+    display: block;
+  }
+}
+
+.dk-rail-id-copy {
+  min-width: 0;
+}
+
 .dk-rail-kicker {
   font-family: var(--codeFont);
   font-size: 0.67rem;
@@ -1136,7 +1167,7 @@ a.dk-feed-more-btn.internal {
   letter-spacing: 0.12em;
   text-transform: uppercase;
   color: var(--ed-accent);
-  margin-bottom: 0.45rem;
+  margin-bottom: 0.25rem;
 }
 
 .dk-rail-brand {
@@ -1145,7 +1176,7 @@ a.dk-feed-more-btn.internal {
   font-weight: 800;
   letter-spacing: 0.14em;
   color: var(--ed-ink);
-  margin-bottom: 0.55rem;
+  margin-bottom: 0;
 
   span {
     color: var(--ed-accent);

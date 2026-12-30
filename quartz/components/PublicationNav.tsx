@@ -1,4 +1,4 @@
-import { FullSlug, pathToRoot, resolveRelative } from "../util/path"
+import { FullSlug, joinSegments, pathToRoot, resolveRelative } from "../util/path"
 import { QuartzComponent, QuartzComponentConstructor, QuartzComponentProps } from "./types"
 import { classNames } from "../util/lang"
 import { i18n } from "../i18n"
@@ -31,11 +31,13 @@ const PublicationNav: QuartzComponent = ({ fileData, cfg, displayClass }: Quartz
     )
   }
 
+  const brandIconSrc = joinSegments(baseDir, "static/brand-eclipse.webp")
+
   return (
     <div class={classNames(displayClass, "pub-nav-bar")}>
       <a class="pub-brand-slot" href={baseDir} aria-label={`${title} 首页`}>
-        <span class="pub-brand-glyph" aria-hidden="true">
-          <span class="pub-brand-dot" />
+        <span class="pub-brand-glyph">
+          <img src={brandIconSrc} alt="" width="30" height="30" />
         </span>
         <span class="pub-brand-issue">ISSUE 04</span>
       </a>
@@ -90,28 +92,34 @@ PublicationNav.css = `
 }
 
 .pub-brand-glyph {
-  width: 28px;
-  height: 28px;
-  border-radius: 7px;
+  width: 32px;
+  height: 32px;
+  border-radius: 8px;
   border: 1px solid var(--ed-border-strong);
-  background: var(--ed-surface);
+  background: #000000;
+  overflow: hidden;
   display: inline-flex;
   align-items: center;
   justify-content: center;
+  line-height: 0;
+  flex-shrink: 0;
   transition:
     border-color 0.2s ease,
-    background-color 0.2s ease;
+    transform 0.2s ease;
+}
+
+.pub-brand-glyph img {
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  border-radius: 0;
+  object-fit: cover;
+  display: block;
 }
 
 .pub-brand-slot:hover .pub-brand-glyph {
   border-color: var(--ed-accent);
-}
-
-.pub-brand-dot {
-  width: 7px;
-  height: 7px;
-  border-radius: 999px;
-  background: var(--ed-accent);
+  transform: scale(1.04);
 }
 
 .pub-brand-issue {

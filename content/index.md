@@ -141,8 +141,15 @@ cssclasses:
   </div>
   <aside class="dk-rail-col" aria-label="刊物索引与开源项目">
   <div class="dk-rail-card">
-    <div class="dk-rail-kicker">PUBLICATION INDEX</div>
-    <div class="dk-rail-brand">BASIC<span>/</span>XYZ</div>
+    <div class="dk-rail-identity">
+      <div class="dk-rail-exlibris">
+        <img src="./static/brand-monolith.webp" alt="Basic-XYZ 建筑迷宫藏书票印章" width="54" height="54" loading="lazy" />
+      </div>
+      <div class="dk-rail-id-copy">
+        <div class="dk-rail-kicker">PUBLICATION INDEX</div>
+        <div class="dk-rail-brand">BASIC<span>/</span>XYZ</div>
+      </div>
+    </div>
     <div class="dk-rail-note">聚焦认知盲区拆解、AI Agent 工程架构演进与第一性原理研读的独立数字刊物。</div>
     <div class="dk-rail-stats">
       <div class="dk-rail-stat">
