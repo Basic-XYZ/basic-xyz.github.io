@@ -23,7 +23,6 @@ export const sharedPageComponents: SharedLayout = {
   footer: Component.Footer({
     links: {
       GitHub: "https://github.com/Basic-XYZ",
-      RSS: "/index.xml",
     },
   }),
 }

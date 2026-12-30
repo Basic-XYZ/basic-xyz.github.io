@@ -45,8 +45,8 @@ cssclasses:
         <h3>basic-xyz.github.io</h3>
         <span>Quartz v4 · Publication</span>
       </div>
-      <p>本站源码与内容仓库，承担认知拓展长文连载、开源项目归档与 RSS 订阅分发。</p>
-      <div class="pub-project-topics">Quartz v4 · 思想刊物排版 · RSS</div>
+      <p>本站源码与内容仓库，承担认知拓展长文连载、研读文库与开源项目归档。</p>
+      <div class="pub-project-topics">Quartz v4 · 思想刊物排版 · 静态发布</div>
     </div>
     <a class="pub-repo-btn" href="https://github.com/Basic-XYZ/basic-xyz.github.io" target="_blank" rel="noopener">GitHub ↗</a>
   </div>

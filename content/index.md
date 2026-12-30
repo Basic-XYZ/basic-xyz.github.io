@@ -139,7 +139,6 @@ cssclasses:
       <div class="dk-rail-brand">Baku</div>
     </div>
     <div class="dk-rail-note">关于判断盲区、Agent 工程架构与第一性原理的长期笔记。</div>
-    <a class="dk-rail-rss" href="./index.xml">订阅 RSS</a>
   </div>
   <div class="dk-rail-block">
     <div class="dk-rail-head">
