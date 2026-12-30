@@ -12,11 +12,11 @@ description: 2026→2027 跨年思考笔记：主流模型不到 30 天一更，
 
 <figure class="editorial-hero">
   <div class="editorial-hero-media">
-    <img src="../assets/2027-ai-cadence/hero-flywheel-desk.webp" alt="暖纸铜版画插图：胡桃木建筑师书桌俯视半透视，左侧卷筒图纸与圆规、上方黄铜卡尺与右侧摊开的线装笔记，分别引出赤陶红与深墨绿墨线，平滑汇入桌面中央同一张蓝图主线" loading="eager" />
+    <img src="../assets/2027-ai-cadence/hero-flywheel-desk.webp" alt="12月底傍晚室内书桌实景纪实摄影：冷调冬日暮色从左侧落地窗透入，与右前方磨砂黑金属台灯的暖色光形成冷暖层次；深灰木桌中央偏左摊开浅灰布面笔记本，纸页仅有一条干净手绘单向曲线，旁放哑光黑钢笔与深蓝陶瓷热茶杯，右后方浅景深中是一台半合的笔记本电脑与冬夜远景灯火" loading="eager" />
   </div>
   <figcaption>
     <span class="ed-fig-tag">Note Plate 01</span>
-    <span>主业实战、长期判断力与公开沉淀，如果各自铺一张桌面，只会互相抢夺注意力；让三条线索汇入同一张图纸，精力才开始产生复利。</span>
+    <span>主业实战、长期判断力与公开沉淀，如果各自铺一张桌面，只会互相抢夺注意力；让三条线索汇入同一条主线，精力才开始产生复利。</span>
   </figcaption>
 </figure>
 
@@ -36,69 +36,12 @@ description: 2026→2027 跨年思考笔记：主流模型不到 30 天一更，
 <figure class="editorial-figure editorial-diagram">
   <div class="ed-fig-header">
     <span class="ed-fig-kicker">Figure A · 精力结构对照</span>
-    <span class="ed-fig-title">把精力拆成三份工（互相内耗） vs 一条单向顺流（同源复利）</span>
+    <span class="ed-fig-title">把精力拆成三份工（折返内耗） vs 一条单向顺流（同源复利）</span>
   </div>
-  <div class="ed-arch-grid">
-    <div class="ed-arch-col is-correlated">
-      <div class="ed-arch-col-head">
-        <span class="ed-arch-col-title">三份孤立的工 · 注意力切片</span>
-        <span class="ed-arch-badge is-red">互相消耗</span>
-      </div>
-      <div class="ed-arch-stack">
-        <div class="ed-arch-node">
-          <div class="ed-node-label"><span class="ed-node-num">01</span>主业忙碌线</div>
-          <div class="ed-node-desc">接需求、等排期、催交付、核对口径，忙完一天难留可迁移积累</div>
-        </div>
-        <div class="ed-arch-arrow is-friction" aria-hidden="true">
-          <svg width="88" height="18" viewBox="0 0 88 18"><line x1="8" y1="9" x2="34" y2="9" stroke="currentColor" stroke-width="1.4" stroke-dasharray="3 2"/><path d="M40 5 L48 13 M48 5 L40 13" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/><line x1="54" y1="9" x2="80" y2="9" stroke="currentColor" stroke-width="1.4" stroke-dasharray="3 2"/></svg>
-        </div>
-        <div class="ed-arch-node">
-          <div class="ed-node-label"><span class="ed-node-num">02</span>业余追新线</div>
-          <div class="ed-node-desc">半夜追 30 天就过期的模型技巧与工具榜单，和手头业务两张皮</div>
-        </div>
-        <div class="ed-arch-arrow is-friction" aria-hidden="true">
-          <svg width="88" height="18" viewBox="0 0 88 18"><line x1="8" y1="9" x2="34" y2="9" stroke="currentColor" stroke-width="1.4" stroke-dasharray="3 2"/><path d="M40 5 L48 13 M48 5 L40 13" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/><line x1="54" y1="9" x2="80" y2="9" stroke="currentColor" stroke-width="1.4" stroke-dasharray="3 2"/></svg>
-        </div>
-        <div class="ed-arch-node">
-          <div class="ed-node-label"><span class="ed-node-num">03</span>外部硬凑线</div>
-          <div class="ed-node-desc">另起炉灶硬编选题，顺带盯盘看短期波动，跟工作日抢精力</div>
-        </div>
-      </div>
-      <div class="ed-arch-outcome is-red">结果：三条线反复冷启动，越拼越累，哪一条都没跑出复利</div>
-    </div>
-    <div class="ed-arch-col is-orthogonal">
-      <div class="ed-arch-col-head">
-        <span class="ed-arch-col-title">一条单向顺流 · 同源吃三遍</span>
-        <span class="ed-arch-badge is-teal">单向复利</span>
-      </div>
-      <div class="ed-arch-stack">
-        <div class="ed-arch-node">
-          <div class="ed-node-label"><span class="ed-node-num">S1</span>主业出真问题</div>
-          <div class="ed-node-desc">直接扛 1–2 个能算账的业务指标，让真实业务暴露值得解的卡点</div>
-        </div>
-        <div class="ed-arch-arrow" aria-hidden="true">
-          <svg width="20" height="18" viewBox="0 0 20 18"><line x1="10" y1="0" x2="10" y2="12" stroke="currentColor" stroke-width="1.5"/><path d="M5 10 L10 16 L15 10" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
-        </div>
-        <div class="ed-arch-node">
-          <div class="ed-node-label"><span class="ed-node-num">S2</span>只练高半衰期能力</div>
-          <div class="ed-node-desc">围绕当前真问题，重仓「问题定义与验收」及「端到端业务判断」</div>
-        </div>
-        <div class="ed-arch-arrow" aria-hidden="true">
-          <svg width="20" height="18" viewBox="0 0 20 18"><line x1="10" y1="0" x2="10" y2="12" stroke="currentColor" stroke-width="1.5"/><path d="M5 10 L10 16 L15 10" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
-        </div>
-        <div class="ed-arch-node">
-          <div class="ed-node-label"><span class="ed-node-num">S3</span>副产品沉淀外部资产</div>
-          <div class="ed-node-desc">把日常踩坑与解题过程脱敏提炼为公开复盘、开源工具与作品集</div>
-        </div>
-        <div class="ed-arch-node is-foundation">
-          <div class="ed-node-label"><span class="ed-node-num">底盘</span>低频规则化财务安全垫</div>
-          <div class="ed-node-desc">基准、回撤阈值与再平衡写进规则，按月/季复核，不盯盘、给心态托底</div>
-        </div>
-      </div>
-      <div class="ed-arch-outcome is-teal">结果：同一份真实问题喂大三件事，精力不撕裂，长期越跑越省力</div>
-    </div>
+  <div class="ed-art-frame is-diagram-canvas">
+    <img src="../assets/2027-ai-cadence/figA-one-way-flow.webp" alt="精力结构对照关系图：左侧展示拆成三份工时的三条孤立折返虚线路径（主业催交付、半夜追30天新技巧、硬凑外部选题与盯盘），彼此拉扯切碎注意力并走向死胡同；右侧展示一条单向顺流主干（主业真问题倒逼重仓高半衰期能力，再脱敏剥离出副产品外部资产），底部由低频规则化财务安全垫托底" loading="lazy" />
   </div>
-  <figcaption><strong>结构差异：</strong>顺流的关键在于只保留一个问题源头——主业里的真问题驱动能力进化，解题过程的副产品喂养外部资产，规则化理财托住底盘情绪。</figcaption>
+  <figcaption><strong>结构差异：</strong>顺流的关键在于只保留一个问题源头——主业里的真问题倒逼能力进化，解题过程的副产品喂养外部资产，规则化理财托住底盘情绪。</figcaption>
 </figure>
 
 把这张图拆开，2027 年的动作其实很清晰，就是三段接力的事。
@@ -133,13 +76,13 @@ AI 把单点执行成本大幅压低之后，跨角色实践者反而拿到了�
 
 <figure class="editorial-figure">
   <div class="ed-fig-header">
-    <span class="ed-fig-kicker">Note Plate 02 · 能力筛网</span>
-    <span class="ed-fig-title">把 30 天消散的火花筛出去，留下能沉淀复利的硬家伙</span>
+    <span class="ed-fig-kicker">Note Plate 02 · 能力半衰期</span>
+    <span class="ed-fig-title">让风吹走 30 天消散的碎纸，留下真正压得住阵脚的硬家伙</span>
   </div>
   <div class="ed-art-frame">
-    <img src="../assets/2027-ai-cadence/plate-halflife-filter.webp" alt="暖纸铜版画静物插图：深色胡桃木书桌上立着黄铜细筛与古典沙漏，上方细碎的赤陶色火花与纸屑迅速消散在空气中，下方图纸上稳稳沉淀着温润深色石块、建筑拱心石、黄铜比例规与测绘铅锤" loading="lazy" />
+    <img src="../assets/2027-ai-cadence/plate-halflife-filter.webp" alt="上午冷调自然光下的水磨石台面静物纪实摄影：画面左侧揉皱的便签纸与半透明描图纸被微风吹起、轻微失焦，右侧稳稳摆放着无刻度拉丝不锈钢游标卡尺、深灰玄武岩镇纸与深墨绿硬壳精装书，日光拉出清晰利落的投影" loading="lazy" />
   </div>
-  <figcaption><strong>半衰期隐喻：</strong>工具技巧像筛网上方一闪而过的火花，热闹却散得极快；问题定义、验收眼光与业务直觉，才像留在线框底部的石块与圆规，越磨越称手。</figcaption>
+  <figcaption><strong>半衰期对照：</strong>零散的模型技巧像窗边一阵风就能吹散的便签，热闹却留不住；问题定义、验收眼光与业务直觉，才像案头压得住阵脚的卡尺与石块，越用越称手。</figcaption>
 </figure>
 
 ### 重仓 2 个越老越值钱的方向
@@ -168,84 +111,11 @@ AI 十分钟能给你生成 100 版产品文案、交互草图和增长实验方
 
 <figure class="editorial-figure editorial-diagram">
   <div class="ed-fig-header">
-    <span class="ed-fig-kicker">Figure B · 实践分层决策矩阵</span>
+    <span class="ed-fig-kicker">Figure B · 实践分层决策坐标</span>
     <span class="ed-fig-title">「能力半衰期 × 决策可逆性」四象限行动准则</span>
   </div>
-  <div class="ed-matrix-shell">
-    <div class="ed-matrix-axis-top" aria-hidden="true">
-      <span class="ed-axis-end is-left">
-        <svg width="16" height="12" viewBox="0 0 16 12"><path d="M6 2 L2 6 L6 10 M2 6 L15 6" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
-        不可逆 · 高代价
-      </span>
-      <span class="ed-axis-center">X 轴：决策可逆性</span>
-      <span class="ed-axis-end is-right">
-        可逆 · 低试错成本
-        <svg width="16" height="12" viewBox="0 0 16 12"><path d="M10 2 L14 6 L10 10 M1 6 L14 6" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
-      </span>
-    </div>
-    <div class="ed-matrix-body">
-      <div class="ed-matrix-axis-side" aria-hidden="true">
-        <span class="ed-axis-v-end is-top">
-          <svg width="10" height="12" viewBox="0 0 10 12"><path d="M2 5 L5 2 L8 5 M5 2 L5 11" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
-          <span class="ed-axis-v-label">高半衰期</span>
-        </span>
-        <span class="ed-axis-v-line"></span>
-        <span class="ed-axis-v-end is-bottom">
-          <span class="ed-axis-v-label">短半衰期</span>
-          <svg width="10" height="12" viewBox="0 0 10 12"><path d="M2 7 L5 10 L8 7 M5 1 L5 10" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
-        </span>
-      </div>
-      <div class="ed-matrix-grid">
-        <div class="ed-matrix-cell is-teal-guard">
-          <div class="ed-matrix-meta">
-            <span class="ed-matrix-coord">高半衰期 × 不可逆</span>
-            <span class="ed-matrix-badge is-teal">守死高标准</span>
-          </div>
-          <div class="ed-matrix-title">慢拍板，双通道核验</div>
-          <ul>
-            <li>线上数据、资金流向与核心架构边界</li>
-            <li>对外正式口径与长期财务规则条款</li>
-          </ul>
-          <div class="ed-matrix-rule">动作：立硬红线，抓 AI 集体盲区</div>
-        </div>
-        <div class="ed-matrix-cell is-teal-sprint">
-          <div class="ed-matrix-meta">
-            <span class="ed-matrix-coord">高半衰期 × 可逆</span>
-            <span class="ed-matrix-badge is-teal">重仓高频试</span>
-          </div>
-          <div class="ed-matrix-title">70 分快推真环境，攒复利判断</div>
-          <ul>
-            <li>问题定义、业务实验与用户痛点验证</li>
-            <li>推广选题、小原型与副产品公开复盘</li>
-          </ul>
-          <div class="ed-matrix-rule">动作：尽快拿真实回流数据，及时止损或放大</div>
-        </div>
-        <div class="ed-matrix-cell is-red-warn">
-          <div class="ed-matrix-meta">
-            <span class="ed-matrix-coord">短半衰期 × 不可逆</span>
-            <span class="ed-matrix-badge is-red">严防踩坑区</span>
-          </div>
-          <div class="ed-matrix-title">不拿生产主干替尝鲜买单</div>
-          <ul>
-            <li>刚发布的新框架直接接入核心主流程</li>
-            <li>把临时绕路编排写死成团队长期依赖</li>
-          </ul>
-          <div class="ed-matrix-rule">动作：严格隔离沙箱，核心层拒绝跟风耦合</div>
-        </div>
-        <div class="ed-matrix-cell is-muted-cut">
-          <div class="ed-matrix-meta">
-            <span class="ed-matrix-coord">短半衰期 × 可逆</span>
-            <span class="ed-matrix-badge is-muted">果断砍焦虑</span>
-          </div>
-          <div class="ed-matrix-title">等两周再看，别当信息仓鼠</div>
-          <ul>
-            <li>全网第一时间追新、刷评测与提示词咒语</li>
-            <li>只停在“看懂了”的收藏囤积与炫技折腾</li>
-          </ul>
-          <div class="ed-matrix-rule">动作：社区跑稳两周且真解眼前卡点，再接入</div>
-        </div>
-      </div>
-    </div>
+  <div class="ed-art-frame is-diagram-canvas">
+    <img src="../assets/2027-ai-cadence/figB-halflife-reversibility.webp" alt="能力半衰期与决策可逆性二维坐标决策图：纵轴从短半衰期到高半衰期，横轴从决策不可逆到决策可逆；左上守死高标准（慢拍板双通道核验），右上重仓高频试（70分快推真环境攒复利判断），左下严防踩坑区（不拿生产主干替尝鲜买单），右下果断砍焦虑（等社区跑稳两周再看）" loading="lazy" />
   </div>
   <figcaption><strong>两刀定节奏：</strong>纵轴按半衰期决定“值不值得长期重仓”，横轴按可逆性决定“该 70 分快跑还是守死高标准”。</figcaption>
 </figure>

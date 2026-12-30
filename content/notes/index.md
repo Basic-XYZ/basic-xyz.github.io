@@ -28,7 +28,7 @@ cssclasses:
       <div class="pub-issue-title">模型不到 30 天一更的时代，2027 别把自己拆成三份工</div>
       <p class="pub-issue-excerpt">年底最耗人的，不是同时想要主业站稳、能力进化与外部积累，而是把它们当成三份彼此独立的工来打。聊一条单向顺流的工作与沉淀结构，以及按半衰期与可逆性做取舍的 2027 实践账本。</p>
       <div class="pub-issue-foot">
-        <span class="pub-issue-tags">2026→2027 跨年笔记 · 2 张社论插画 · 2 张关系图解</span>
+        <span class="pub-issue-tags">2026→2027 跨年笔记 · 2 张纪实配图 · 2 张关系图解</span>
         <span class="pub-issue-cta">阅读全文 →</span>
       </div>
     </div>
