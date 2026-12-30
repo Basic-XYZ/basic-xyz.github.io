@@ -7,7 +7,7 @@ cssclasses:
 ---
 
 <div class="pub-section-intro">
-  <div class="pub-section-kicker">COGNITIVE LAB · ZPD TRAINING SERIES</div>
+  <div class="pub-section-kicker">Essays · 认知拓展</div>
   <p>每篇从真实工作现场提炼一个高价值的判断盲区，锚定在维果茨基「最近发展区（ZPD）」——拆透底层机制、类比边界与可执行检查动作，并附 3 道迁移检验题用于复测校准。</p>
 </div>
 

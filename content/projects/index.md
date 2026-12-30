@@ -7,7 +7,7 @@ cssclasses:
 ---
 
 <div class="pub-section-intro">
-  <div class="pub-section-kicker">OPEN SOURCE ARCHIVE · GITHUB.COM/BASIC-XYZ</div>
+  <div class="pub-section-kicker">Open Source · 开源索引</div>
   <p>公开维护的原创仓库索引，涵盖面向多端 AI Coding 的中文 Skills 体系、实测可复用的生图配方库，以及本站源码。</p>
 </div>
 

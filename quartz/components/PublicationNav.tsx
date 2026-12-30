@@ -37,17 +37,12 @@ const PublicationNav: QuartzComponent = ({ fileData, cfg, displayClass }: Quartz
     <div class={classNames(displayClass, "pub-nav-bar")}>
       <a class="pub-brand-slot" href={baseDir} aria-label={`${title} 首页`}>
         <span class="pub-brand-glyph">
-          <img src={brandIconSrc} alt="" width="30" height="30" />
+          <img src={brandIconSrc} alt="" width="34" height="34" />
         </span>
-        <span class="pub-brand-issue">ISSUE 04</span>
       </a>
 
       <a class="pub-masthead" href={baseDir} aria-label={title}>
-        <span>BASIC</span>
-        <span class="pub-masthead-slash" aria-hidden="true">
-          /
-        </span>
-        <span>XYZ</span>
+        {title}
       </a>
 
       <nav class="pub-nav-links" aria-label="主导航">
@@ -81,21 +76,13 @@ PublicationNav.css = `
   justify-self: start;
   display: inline-flex;
   align-items: center;
-  gap: 0.65rem;
   text-decoration: none;
-  color: var(--ed-muted);
-  transition: color 0.18s ease;
-}
-
-.pub-brand-slot:hover {
-  color: var(--ed-ink);
 }
 
 .pub-brand-glyph {
-  width: 32px;
-  height: 32px;
-  border-radius: 8px;
-  border: 1px solid var(--ed-border-strong);
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
   background: #000000;
   overflow: hidden;
   display: inline-flex;
@@ -103,9 +90,7 @@ PublicationNav.css = `
   justify-content: center;
   line-height: 0;
   flex-shrink: 0;
-  transition:
-    border-color 0.2s ease,
-    transform 0.2s ease;
+  transition: transform 0.22s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.18s ease;
 }
 
 .pub-brand-glyph img {
@@ -118,32 +103,20 @@ PublicationNav.css = `
 }
 
 .pub-brand-slot:hover .pub-brand-glyph {
-  border-color: var(--ed-accent);
-  transform: scale(1.04);
-}
-
-.pub-brand-issue {
-  font-family: var(--codeFont);
-  font-size: 0.7rem;
-  font-weight: 500;
-  letter-spacing: 0.12em;
-  text-transform: uppercase;
-  color: var(--ed-muted);
-  white-space: nowrap;
+  transform: scale(1.06);
+  opacity: 0.9;
 }
 
 .pub-masthead {
   grid-column: 2;
   grid-row: 1;
   justify-self: center;
-  display: inline-flex;
-  align-items: baseline;
-  gap: 0.08em;
-  font-family: var(--bodyFont);
-  font-size: 1.24rem;
-  font-weight: 800;
-  letter-spacing: 0.16em;
-  text-transform: uppercase;
+  font-family: var(--artFont, "Instrument Serif", "Cormorant Garamond", Georgia, serif);
+  font-style: italic;
+  font-size: 2.15rem;
+  font-weight: 400;
+  line-height: 1;
+  letter-spacing: 0.03em;
   color: var(--ed-ink);
   text-decoration: none;
   white-space: nowrap;
@@ -152,13 +125,7 @@ PublicationNav.css = `
 
 .pub-masthead:hover {
   color: var(--ed-ink);
-  opacity: 0.86;
-}
-
-.pub-masthead-slash {
-  color: var(--ed-accent);
-  font-weight: 600;
-  margin: 0 0.04em;
+  opacity: 0.82;
 }
 
 .pub-nav-links {
@@ -167,9 +134,9 @@ PublicationNav.css = `
   display: flex;
   align-items: center;
   justify-content: center;
-  gap: 2.15rem;
+  gap: 2.25rem;
   padding-top: 0.85rem;
-  margin-top: 0.9rem;
+  margin-top: 0.75rem;
   border-top: 1px solid var(--ed-border);
   min-width: 0;
 }
@@ -183,7 +150,7 @@ PublicationNav.css = `
   color: var(--ed-muted);
   text-decoration: none;
   white-space: nowrap;
-  padding: 0.25rem 0.1rem 0.8rem;
+  padding: 0.2rem 0.1rem 0.82rem;
   transition: color 0.18s ease;
 }
 
@@ -208,21 +175,26 @@ PublicationNav.css = `
 
 @media all and (max-width: 720px) {
   .pub-brand-slot {
-    display: none;
+    grid-column: 1;
+    justify-self: start;
+  }
+
+  .pub-brand-glyph {
+    width: 28px;
+    height: 28px;
   }
 
   .pub-masthead {
-    grid-column: 1;
-    justify-self: start;
-    font-size: 1.06rem;
-    letter-spacing: 0.12em;
+    grid-column: 2;
+    justify-self: center;
+    font-size: 1.75rem;
   }
 
   .pub-nav-links {
     justify-content: flex-start;
-    gap: 1.4rem;
+    gap: 1.45rem;
     padding-top: 0.65rem;
-    margin-top: 0.65rem;
+    margin-top: 0.6rem;
     overflow-x: auto;
     scrollbar-width: none;
   }
@@ -233,7 +205,7 @@ PublicationNav.css = `
 
   .pub-nav-link {
     font-size: 0.85rem;
-    padding: 0.2rem 0 0.65rem;
+    padding: 0.2rem 0 0.68rem;
   }
 }
 `

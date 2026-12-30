@@ -7,7 +7,7 @@ cssclasses:
 ---
 
 <div class="pub-section-intro">
-  <div class="pub-section-kicker">READING ARCHIVE · 59 CURATED NOTES</div>
+  <div class="pub-section-kicker">Reading Archive · 59 篇</div>
   <p>围绕 Agent 工程架构、上下文与 Harness 演进、AI 产业观察及思维系统的长期研读归档。按时间倒序排列，可按主题筛选浏览。</p>
 </div>
 

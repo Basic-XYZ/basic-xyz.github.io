@@ -59,22 +59,22 @@ BackToTop.afterDOMLoaded = script
 BackToTop.css = `
 .pub-back-to-top {
   position: fixed !important;
-  right: 2rem;
-  bottom: 2rem;
+  right: 1.75rem;
+  bottom: 2.25rem;
   z-index: 90;
   width: 44px;
   height: 44px;
   padding: 0;
   margin: 0;
-  border: 1px solid var(--ed-border, rgba(255, 255, 255, 0.1));
+  border: 1px solid var(--ed-border-strong, rgba(255, 255, 255, 0.18));
   border-radius: 999px;
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  background: color-mix(in srgb, var(--ed-surface, #111316) 88%, transparent);
+  background: color-mix(in srgb, var(--ed-paper, #000000) 86%, transparent);
   backdrop-filter: blur(12px);
   -webkit-backdrop-filter: blur(12px);
-  box-shadow: 0 10px 28px rgba(0, 0, 0, 0.48);
+  box-shadow: 0 10px 28px rgba(0, 0, 0, 0.55);
   color: var(--ed-ink, #ffffff);
   cursor: pointer;
   opacity: 0;
@@ -86,6 +86,23 @@ BackToTop.css = `
     color 0.16s ease,
     border-color 0.18s ease,
     box-shadow 0.2s ease;
+}
+
+/* Keep the button inside the reader's sightline on wide monitors:
+   1. On essay pages, anchor directly below the right TOC / Backlinks rail.
+   2. On full-width index pages, anchor right beside the 1120px page container. */
+@media all and (min-width: 1020px) {
+  body:has(#quartz-body > .sidebar.right:not(:empty)) .pub-back-to-top {
+    left: min(calc(50% + 318px), calc(100vw - 64px));
+    right: auto;
+  }
+}
+
+@media all and (min-width: 1260px) {
+  body:not(:has(#quartz-body > .sidebar.right:not(:empty))) .pub-back-to-top {
+    left: calc(50% + 548px);
+    right: auto;
+  }
 }
 
 :root[saved-theme="light"] .pub-back-to-top {

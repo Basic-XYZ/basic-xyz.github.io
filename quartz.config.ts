@@ -8,7 +8,7 @@ import * as Plugin from "./quartz/plugins"
  */
 const config: QuartzConfig = {
   configuration: {
-    pageTitle: "Basic-XYZ",
+    pageTitle: "Baku",
     pageTitleSuffix: "",
     enableSPA: true,
     enablePopovers: true,
@@ -50,9 +50,9 @@ const config: QuartzConfig = {
           textHighlight: "rgba(67, 92, 80, 0.16)",
         },
         darkMode: {
-          light: "#060708",
-          lightgray: "#1c1f23",
-          gray: "#868c95",
+          light: "#000000",
+          lightgray: "#1a1c1f",
+          gray: "#8a8f98",
           darkgray: "#d6dae0",
           dark: "#ffffff",
           secondary: "#ffffff",
