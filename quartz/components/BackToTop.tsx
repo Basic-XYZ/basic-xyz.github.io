@@ -62,20 +62,20 @@ BackToTop.css = `
   right: 2rem;
   bottom: 2rem;
   z-index: 90;
-  width: 42px;
-  height: 42px;
+  width: 44px;
+  height: 44px;
   padding: 0;
   margin: 0;
-  border: none;
+  border: 1px solid var(--ed-border, rgba(255, 255, 255, 0.1));
   border-radius: 999px;
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  background: color-mix(in srgb, var(--ed-surface, #ffffff) 92%, transparent);
-  backdrop-filter: blur(10px);
-  -webkit-backdrop-filter: blur(10px);
-  box-shadow: 0 4px 16px rgba(20, 21, 24, 0.08);
-  color: var(--ed-ink, #141518);
+  background: color-mix(in srgb, var(--ed-surface, #111316) 88%, transparent);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  box-shadow: 0 10px 28px rgba(0, 0, 0, 0.48);
+  color: var(--ed-ink, #ffffff);
   cursor: pointer;
   opacity: 0;
   pointer-events: none;
@@ -84,11 +84,12 @@ BackToTop.css = `
     opacity 0.22s ease,
     transform 0.22s cubic-bezier(0.22, 1, 0.36, 1),
     color 0.16s ease,
+    border-color 0.18s ease,
     box-shadow 0.2s ease;
 }
 
-:root[saved-theme="dark"] .pub-back-to-top {
-  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.42);
+:root[saved-theme="light"] .pub-back-to-top {
+  box-shadow: 0 6px 20px rgba(13, 14, 16, 0.1);
 }
 
 .pub-back-to-top.is-visible {
@@ -98,9 +99,9 @@ BackToTop.css = `
 }
 
 .pub-back-to-top:hover {
-  color: var(--ed-red, #c43e29);
+  color: var(--ed-accent, #7fa090);
+  border-color: var(--ed-accent-border, rgba(127, 160, 144, 0.42));
   transform: translateY(-2px) scale(1.03);
-  box-shadow: 0 8px 22px rgba(20, 21, 24, 0.12);
 }
 
 .pub-back-to-top:active {
@@ -108,25 +109,25 @@ BackToTop.css = `
 }
 
 .pub-back-to-top:focus-visible {
-  outline: 2px solid var(--ed-red, #c43e29);
+  outline: 2px solid var(--ed-accent, #7fa090);
   outline-offset: 3px;
 }
 
 .pub-back-to-top .btt-ring-svg {
   position: absolute;
-  inset: 0;
-  width: 100%;
-  height: 100%;
+  inset: -1px;
+  width: calc(100% + 2px);
+  height: calc(100% + 2px);
   transform: rotate(-90deg);
   pointer-events: none;
 }
 
 .pub-back-to-top .btt-track-ring {
-  stroke: var(--ed-border, rgba(20, 21, 24, 0.14));
+  stroke: var(--ed-border, rgba(255, 255, 255, 0.12));
 }
 
 .pub-back-to-top .btt-progress-ring {
-  stroke: var(--ed-red, #c43e29);
+  stroke: var(--ed-accent, #7fa090);
   stroke-linecap: round;
   transition: stroke-dashoffset 0.1s linear;
 }

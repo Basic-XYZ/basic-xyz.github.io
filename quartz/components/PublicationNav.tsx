@@ -33,9 +33,21 @@ const PublicationNav: QuartzComponent = ({ fileData, cfg, displayClass }: Quartz
 
   return (
     <div class={classNames(displayClass, "pub-nav-bar")}>
-      <a class="pub-brand" href={baseDir}>
-        {title}
+      <a class="pub-brand-slot" href={baseDir} aria-label={`${title} 首页`}>
+        <span class="pub-brand-glyph" aria-hidden="true">
+          <span class="pub-brand-dot" />
+        </span>
+        <span class="pub-brand-issue">ISSUE 04</span>
       </a>
+
+      <a class="pub-masthead" href={baseDir} aria-label={title}>
+        <span>BASIC</span>
+        <span class="pub-masthead-slash" aria-hidden="true">
+          /
+        </span>
+        <span>XYZ</span>
+      </a>
+
       <nav class="pub-nav-links" aria-label="主导航">
         {NAV_ITEMS.map((item) => {
           const href =
@@ -58,53 +70,121 @@ const PublicationNav: QuartzComponent = ({ fileData, cfg, displayClass }: Quartz
 
 PublicationNav.css = `
 .pub-nav-bar {
-  display: flex;
-  align-items: center;
-  gap: 2.25rem;
-  min-width: 0;
-  flex: 1 1 auto;
+  display: contents;
 }
 
-.pub-brand {
-  font-family: var(--headerFont);
-  font-size: 1.28rem;
-  font-weight: 700;
-  letter-spacing: -0.025em;
-  color: var(--dark);
+.pub-brand-slot {
+  grid-column: 1;
+  grid-row: 1;
+  justify-self: start;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.65rem;
+  text-decoration: none;
+  color: var(--ed-muted);
+  transition: color 0.18s ease;
+}
+
+.pub-brand-slot:hover {
+  color: var(--ed-ink);
+}
+
+.pub-brand-glyph {
+  width: 28px;
+  height: 28px;
+  border-radius: 7px;
+  border: 1px solid var(--ed-border-strong);
+  background: var(--ed-surface);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  transition:
+    border-color 0.2s ease,
+    background-color 0.2s ease;
+}
+
+.pub-brand-slot:hover .pub-brand-glyph {
+  border-color: var(--ed-accent);
+}
+
+.pub-brand-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 999px;
+  background: var(--ed-accent);
+}
+
+.pub-brand-issue {
+  font-family: var(--codeFont);
+  font-size: 0.7rem;
+  font-weight: 500;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--ed-muted);
+  white-space: nowrap;
+}
+
+.pub-masthead {
+  grid-column: 2;
+  grid-row: 1;
+  justify-self: center;
+  display: inline-flex;
+  align-items: baseline;
+  gap: 0.08em;
+  font-family: var(--bodyFont);
+  font-size: 1.24rem;
+  font-weight: 800;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--ed-ink);
   text-decoration: none;
   white-space: nowrap;
-  flex-shrink: 0;
+  transition: opacity 0.18s ease;
 }
 
-.pub-brand:hover {
-  color: var(--tertiary);
+.pub-masthead:hover {
+  color: var(--ed-ink);
+  opacity: 0.86;
+}
+
+.pub-masthead-slash {
+  color: var(--ed-accent);
+  font-weight: 600;
+  margin: 0 0.04em;
 }
 
 .pub-nav-links {
+  grid-column: 1 / -1;
+  grid-row: 2;
   display: flex;
   align-items: center;
-  gap: 1.5rem;
+  justify-content: center;
+  gap: 2.15rem;
+  padding-top: 0.85rem;
+  margin-top: 0.9rem;
+  border-top: 1px solid var(--ed-border);
   min-width: 0;
 }
 
 .pub-nav-link {
   position: relative;
   font-family: var(--bodyFont);
-  font-size: 0.9rem;
-  font-weight: 400;
-  color: var(--gray);
+  font-size: 0.88rem;
+  font-weight: 500;
+  letter-spacing: 0.02em;
+  color: var(--ed-muted);
   text-decoration: none;
   white-space: nowrap;
-  padding: 0.25rem 0;
-  transition: color 0.16s ease;
+  padding: 0.25rem 0.1rem 0.8rem;
+  transition: color 0.18s ease;
 }
 
 .pub-nav-link:hover {
-  color: var(--dark);
+  color: var(--ed-ink);
 }
 
 .pub-nav-link.is-active {
-  color: var(--dark);
+  color: var(--ed-ink);
   font-weight: 600;
 }
 
@@ -113,27 +193,28 @@ PublicationNav.css = `
   position: absolute;
   left: 0;
   right: 0;
-  bottom: -2px;
-  height: 1.5px;
-  background: var(--tertiary);
+  bottom: -1px;
+  height: 2px;
+  background: var(--ed-ink);
 }
 
 @media all and (max-width: 720px) {
-  .pub-nav-bar {
-    display: contents;
+  .pub-brand-slot {
+    display: none;
   }
 
-  .pub-brand {
-    order: 1;
-    font-size: 1.15rem;
+  .pub-masthead {
+    grid-column: 1;
+    justify-self: start;
+    font-size: 1.06rem;
+    letter-spacing: 0.12em;
   }
 
   .pub-nav-links {
-    order: 3;
-    flex-basis: 100%;
-    gap: 1.15rem;
-    padding-top: 0.55rem;
-    border-top: 1px solid var(--ed-border);
+    justify-content: flex-start;
+    gap: 1.4rem;
+    padding-top: 0.65rem;
+    margin-top: 0.65rem;
     overflow-x: auto;
     scrollbar-width: none;
   }
@@ -143,7 +224,8 @@ PublicationNav.css = `
   }
 
   .pub-nav-link {
-    font-size: 0.86rem;
+    font-size: 0.85rem;
+    padding: 0.2rem 0 0.65rem;
   }
 }
 `
