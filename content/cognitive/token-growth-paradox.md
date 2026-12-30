@@ -63,7 +63,7 @@ description: 拆解高算力 AI 协作中“产出暴涨却没成长”的双重
     <span class="ed-fig-title">环外审批模式（Execution-Only） vs 预测误差校准模式（Calibration Loop）</span>
   </div>
   <div class="ed-art-frame">
-    <img src="../assets/token-growth-paradox/mechanism-two-loops.png" alt="两种人机反馈环机制对比图：左侧为环外审批模式，探索路径、撞墙报错与修正假设全部闭合在 Agent 上下文窗口内，人只消费顺滑成品导致技能静默钝化；右侧为预测误差校准模式，人先闭卷 60 秒下注可证伪预测，再用 AI 算力作为认知风洞压测打脸，让预测误差落回人脑改写因果模型" loading="lazy" />
+    <img src="../assets/token-growth-paradox/mechanism-two-loops.webp" alt="两种人机反馈环机制对比图：左侧为环外审批模式，探索路径、撞墙报错与修正假设全部闭合在 Agent 上下文窗口内，人只消费顺滑成品导致技能静默钝化；右侧为预测误差校准模式，人先闭卷 60 秒下注可证伪预测，再用 AI 算力作为认知风洞压测打脸，让预测误差落回人脑改写因果模型" loading="lazy" />
   </div>
   <figcaption><strong>核心分水岭：</strong>决定能力涨落的不是 Token 总量，而是「预测–误差反馈环」闭合在 Agent 上下文窗口里，还是落回人脑中改写内部模型。</figcaption>
 </figure>
@@ -118,7 +118,7 @@ description: 拆解高算力 AI 协作中“产出暴涨却没成长”的双重
     <span class="ed-fig-title">人机非对称外包与 90/10 算力调向</span>
   </div>
   <div class="ed-art-frame">
-    <img src="../assets/token-growth-paradox/framework-asymmetric-offloading.png" alt="人机非对称外包与 90/10 算力调向框架图：上方划清无益困难（样板 CRUD、配置对齐、环境琐碎报错、批量回归测试全量外包给 AI）与合意困难（定义真问题、架构边界预判、闭卷画状态机、换域迁移测试留给人脑）；中间展示 90% 执行交付算力与 10% 校准风洞算力切分；下方列出明天即可落地的 3 步调向动作" loading="lazy" />
+    <img src="../assets/token-growth-paradox/framework-asymmetric-offloading.webp" alt="人机非对称外包与 90/10 算力调向框架图：上方划清无益困难（样板 CRUD、配置对齐、环境琐碎报错、批量回归测试全量外包给 AI）与合意困难（定义真问题、架构边界预判、闭卷画状态机、换域迁移测试留给人脑）；中间展示 90% 执行交付算力与 10% 校准风洞算力切分；下方列出明天即可落地的 3 步调向动作" loading="lazy" />
   </div>
   <figcaption><strong>人机非对称外包：</strong>不削减总算力，也不退回低杠杆手搓；用 90% 的执行算力抹平机械摩擦，切出 10% 的校准算力专挑自己判断的漏洞。</figcaption>
 </figure>

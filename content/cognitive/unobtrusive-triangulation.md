@@ -64,7 +64,7 @@ description: 承接 Issue 01「共因失效」的进阶续篇：拆解共同方�
     <span class="ed-fig-title">伪正交（共同方法偏差 + 反应性） vs 真三角验证（误差结构互补）</span>
   </div>
   <div class="ed-art-frame">
-    <img src="../assets/unobtrusive-triangulation/mechanism-method-bias-vs-triangulation.png" alt="伪正交与真三角验证机制对照图：左侧展示仅换执行主体或形式外壳却共享同一介入式模态时，会触发观察者反应性与共同方法偏差，导致虚假一致的回声室效应；右侧展示介入式直接观测（指代清晰但高反应性）与非介入式副产品痕迹（零反应性但易多因一果混杂）交叉扣锁，通过误差结构互补逼近真实" loading="lazy" />
+    <img src="../assets/unobtrusive-triangulation/mechanism-method-bias-vs-triangulation.webp" alt="伪正交与真三角验证机制对照图：左侧展示仅换执行主体或形式外壳却共享同一介入式模态时，会触发观察者反应性与共同方法偏差，导致虚假一致的回声室效应；右侧展示介入式直接观测（指代清晰但高反应性）与非介入式副产品痕迹（零反应性但易多因一果混杂）交叉扣锁，通过误差结构互补逼近真实" loading="lazy" />
   </div>
   <figcaption><strong>核心判据：</strong>别只看两路验证是不是“换了人、换了形式”，先看观测模态是否同源——唯有把误差结构互补的双通道扣锁在一起，才真正压缩造假与误判空间。</figcaption>
 </figure>
@@ -110,7 +110,7 @@ Campbell & Fiske（1959）与 Webb 等人（1966）真正强调的，是**用误
     <span class="ed-fig-title">正交通道两步构造法与防翻车边界</span>
   </div>
   <div class="ed-art-frame">
-    <img src="../assets/unobtrusive-triangulation/framework-two-step-orthogonal.png" alt="正交通道两步构造法与防翻车边界框架图：第一步先查模态撞车并提示突击访谈仍属介入式自陈而非物理痕迹；第二步顺主流程锁定供电局峰谷电表、设备损耗与危废回执、上游物流过磅单或服务端自然留存等副产品并反查多因一果混杂；下方对照芝加哥博物馆小鸡展台与商场厕所转角冷清书店的边界翻转警示" loading="lazy" />
+    <img src="../assets/unobtrusive-triangulation/framework-two-step-orthogonal.webp" alt="正交通道两步构造法与防翻车边界框架图：第一步先查模态撞车并提示突击访谈仍属介入式自陈而非物理痕迹；第二步顺主流程锁定供电局峰谷电表、设备损耗与危废回执、上游物流过磅单或服务端自然留存等副产品并反查多因一果混杂；下方对照芝加哥博物馆小鸡展台与商场厕所转角冷清书店的边界翻转警示" loading="lazy" />
   </div>
   <figcaption><strong>防翻车铁律：</strong>先切断“换壳问同类问题”的伪正交，再锁定极难单独造假的副产品，最后一定用高指代直接指标切开多因一果的混杂噪音。</figcaption>
 </figure>

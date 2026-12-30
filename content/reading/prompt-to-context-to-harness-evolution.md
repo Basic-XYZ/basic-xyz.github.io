@@ -304,7 +304,7 @@ Agent 不是只在聊天框里思考，它需要一个可以工作的地方。
 
 [mp.weixin.qq.com](https://mp.weixin.qq.com/s/adQSYnS_vMjXr0DKILWIMA)
 
-![image.png](Harness%20Engineering%EF%BC%9A%E7%94%9F%E4%BA%A7%E7%BA%A7%20AI%20Agent%20Runtime%20%E7%9A%84%E6%9E%B6%E6%9E%84%E4%B8%8E%E8%AE%BE%E8%AE%A1%E5%8E%9F%E5%88%99/image.png)
+![image](../assets/reading/inline/harness-engineering-production-agent-runtime-01.webp)
 
 ### <strong>🚀 引言：AI Agent 的稳定性挑战</strong>
 
@@ -347,13 +347,13 @@ while not finished:
 | <strong>结果可靠性</strong> | 缺乏验证机制，单次推理错误导致整个任务失败 |
 |  |  |
 
-![image.png](Harness%20Engineering%EF%BC%9A%E7%94%9F%E4%BA%A7%E7%BA%A7%20AI%20Agent%20Runtime%20%E7%9A%84%E6%9E%B6%E6%9E%84%E4%B8%8E%E8%AE%BE%E8%AE%A1%E5%8E%9F%E5%88%99/image%201.png)
+![image](../assets/reading/inline/harness-engineering-production-agent-runtime-02.webp)
 
 ### <strong>🏗️ 生产级 Harness 的核心架构（小型操作系统类比）</strong>
 
 完整的 Harness 架构类似小型操作系统，包含五大核心模块，共同构成 <strong>Agent Runtime System</strong>：
 
-![image.png](Harness%20Engineering%EF%BC%9A%E7%94%9F%E4%BA%A7%E7%BA%A7%20AI%20Agent%20Runtime%20%E7%9A%84%E6%9E%B6%E6%9E%84%E4%B8%8E%E8%AE%BE%E8%AE%A1%E5%8E%9F%E5%88%99/image%202.png)
+![image](../assets/reading/inline/harness-engineering-production-agent-runtime-03.webp)
 
 ### <strong>1. Environment（环境）</strong>
 
@@ -438,7 +438,7 @@ while not finished:
 
 [mp.weixin.qq.com](https://mp.weixin.qq.com/s/mNg-fB0DOGIwtTSy43uyVQ)
 
-![image.png](AI%20Agent%E6%9E%B6%E6%9E%84%E6%B7%B1%E5%BA%A6%E8%A7%A3%E6%9E%90%EF%BC%9A%E4%B8%BA%E4%BB%80%E4%B9%88Harness%E8%80%8C%E9%9D%9E%E6%A8%A1%E5%9E%8B%E6%98%AF%E6%A0%B8%E5%BF%83%E7%AB%9E%E4%BA%89%E5%8A%9B/image.png)
+![image](../assets/reading/inline/why-harness-not-model-is-core-moat-01.webp)
 
 ### <strong>🏗️ AI Agent架构的范式转变（背景）</strong>
 
@@ -487,7 +487,7 @@ while not finished:
     update_state(result)
 ```
 
-![image.png](AI%20Agent%E6%9E%B6%E6%9E%84%E6%B7%B1%E5%BA%A6%E8%A7%A3%E6%9E%90%EF%BC%9A%E4%B8%BA%E4%BB%80%E4%B9%88Harness%E8%80%8C%E9%9D%9E%E6%A8%A1%E5%9E%8B%E6%98%AF%E6%A0%B8%E5%BF%83%E7%AB%9E%E4%BA%89%E5%8A%9B/image%201.png)
+![image](../assets/reading/inline/why-harness-not-model-is-core-moat-02.webp)
 
 ### <strong>🚀 Harness：让模型真正工作的"操作系统"（上层架构）</strong>
 
@@ -583,7 +583,7 @@ Harness 负责让整个系统稳定运行。
 
 **模型是引擎。而用户买的，从来都是整辆车。**
 
-![image.png](AI%20Agent%E6%9E%B6%E6%9E%84%E6%B7%B1%E5%BA%A6%E8%A7%A3%E6%9E%90%EF%BC%9A%E4%B8%BA%E4%BB%80%E4%B9%88Harness%E8%80%8C%E9%9D%9E%E6%A8%A1%E5%9E%8B%E6%98%AF%E6%A0%B8%E5%BF%83%E7%AB%9E%E4%BA%89%E5%8A%9B/image%202.png)
+![image](../assets/reading/inline/why-harness-not-model-is-core-moat-03.webp)
 
 ---
 
@@ -593,7 +593,7 @@ Harness 负责让整个系统稳定运行。
 
 [mp.weixin.qq.com](https://mp.weixin.qq.com/s/uJVAlKlfJ0FC7ErSjwbZag)
 
-![image.png](2026%E5%B9%B4AI%E5%B7%A5%E7%A8%8B%E6%A0%B8%E5%BF%83%E8%B6%8B%E5%8A%BF%EF%BC%9AHarness%E5%B7%A5%E7%A8%8B%E5%BC%95%E9%A2%86%E7%B3%BB%E7%BB%9F%E4%B8%BA%E7%8E%8B%E6%97%B6%E4%BB%A3/image.png)
+![image](../assets/reading/inline/2026-ai-engineering-harness-system-era-01.webp)
 
 ### <strong>🚀 AI工程三年进化：从被动沟通到主动设计</strong>
 
@@ -607,11 +607,11 @@ Harness 负责让整个系统稳定运行。
 
 <strong>核心类比</strong>：模型是CPU，上下文窗口是RAM，Harness是<strong>操作系统</strong>，Agent是应用程序。优秀的操作系统能让相同硬件发挥更大潜力。
 
-![image.png](2026%E5%B9%B4AI%E5%B7%A5%E7%A8%8B%E6%A0%B8%E5%BF%83%E8%B6%8B%E5%8A%BF%EF%BC%9AHarness%E5%B7%A5%E7%A8%8B%E5%BC%95%E9%A2%86%E7%B3%BB%E7%BB%9F%E4%B8%BA%E7%8E%8B%E6%97%B6%E4%BB%A3/image%201.png)
+![image](../assets/reading/inline/2026-ai-engineering-harness-system-era-02.webp)
 
 ### <strong>🔑 Harness工程五大核心能力</strong>
 
-![image.png](2026%E5%B9%B4AI%E5%B7%A5%E7%A8%8B%E6%A0%B8%E5%BF%83%E8%B6%8B%E5%8A%BF%EF%BC%9AHarness%E5%B7%A5%E7%A8%8B%E5%BC%95%E9%A2%86%E7%B3%BB%E7%BB%9F%E4%B8%BA%E7%8E%8B%E6%97%B6%E4%BB%A3/image%202.png)
+![image](../assets/reading/inline/2026-ai-engineering-harness-system-era-03.webp)
 
 ### <strong>1. 精准信息装配：地图式精准投喂</strong>
 
