@@ -25,6 +25,7 @@ import Flex from "./Flex"
 import ConditionalRender from "./ConditionalRender"
 import PublicationNav from "./PublicationNav"
 import BackToTop from "./BackToTop"
+import ImageLightbox from "./ImageLightbox"
 
 export {
   ArticleTitle,
@@ -54,4 +55,5 @@ export {
   ConditionalRender,
   PublicationNav,
   BackToTop,
+  ImageLightbox,
 }
