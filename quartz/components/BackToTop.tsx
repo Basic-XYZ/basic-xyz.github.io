@@ -89,11 +89,20 @@ BackToTop.css = `
 }
 
 /* Keep the button inside the reader's sightline on wide monitors:
-   1. On essay pages, anchor directly below the right TOC / Backlinks rail.
-   2. On full-width index pages, anchor right beside the 1120px page container. */
-@media all and (min-width: 1020px) {
+   1. On wide essay pages (>=1240px), content is dead-center (680px wide, right edge at 50%+340px)
+      and TOC starts 44px beside it (50%+384px) -> anchor BackToTop right under the TOC left edge.
+   2. On medium laptop essay pages (1020px-1239px), anchor below the 2-column right TOC.
+   3. On full-width index pages, anchor right beside the 1120px page container. */
+@media all and (min-width: 1240px) {
   body:has(#quartz-body > .sidebar.right:not(:empty)) .pub-back-to-top {
-    left: min(calc(50% + 318px), calc(100vw - 64px));
+    left: min(calc(50% + 384px), calc(100vw - 60px));
+    right: auto;
+  }
+}
+
+@media all and (min-width: 1020px) and (max-width: 1239px) {
+  body:has(#quartz-body > .sidebar.right:not(:empty)) .pub-back-to-top {
+    left: min(calc(50% + 260px), calc(100vw - 60px));
     right: auto;
   }
 }

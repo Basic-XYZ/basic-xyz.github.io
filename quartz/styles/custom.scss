@@ -132,6 +132,12 @@ a {
   padding: 0 2.25rem;
   box-sizing: border-box;
 
+  @media all and (min-width: 1240px) {
+    &:has(> #quartz-body > .sidebar.right:not(:empty)) {
+      max-width: 1280px !important;
+    }
+  }
+
   @media all and (max-width: 760px) {
     padding: 0 1.15rem;
   }
@@ -140,6 +146,8 @@ a {
 // Two-Tier Dan Koe Centered Masthead Header
 .pub-header-shell {
   width: 100%;
+  max-width: 1048px;
+  margin: 0 auto;
   border-bottom: 1px solid var(--ed-border);
 
   > header {
@@ -261,13 +269,24 @@ a {
   padding: 0 !important;
 
   &:has(> .sidebar.right:not(:empty)) {
-    @media all and (min-width: 1020px) {
-      grid-template-columns: minmax(0, 680px) 220px !important;
+    // Wide desktop: true viewport-centered 680px reading column + right TOC closely beside it
+    @media all and (min-width: 1240px) {
+      grid-template-columns: minmax(0, 1fr) minmax(0, 680px) minmax(0, 1fr) !important;
+      grid-template-areas:
+        ". grid-center grid-sidebar-right"
+        ". grid-footer grid-sidebar-right" !important;
+      justify-content: center;
+      column-gap: 2.75rem !important;
+    }
+
+    // Medium laptop: centered 2-column fallback when symmetric side wings < 200px
+    @media all and (min-width: 1020px) and (max-width: 1239px) {
+      grid-template-columns: minmax(0, 680px) 200px !important;
       grid-template-areas:
         "grid-center grid-sidebar-right"
         "grid-footer grid-sidebar-right" !important;
-      justify-content: space-between;
-      column-gap: 4.5rem !important;
+      justify-content: center;
+      column-gap: 2.5rem !important;
     }
 
     @media all and (max-width: 1019px) {
@@ -303,7 +322,10 @@ a {
 
   > .sidebar.right {
     grid-area: grid-sidebar-right;
-    padding: 3rem 0 5.5rem 0.75rem !important;
+    justify-self: start;
+    width: 100%;
+    max-width: 220px;
+    padding: 3rem 0 5.5rem 0 !important;
     border-left: none;
     gap: 2rem;
     height: fit-content;
@@ -323,6 +345,8 @@ a {
     }
 
     @media all and (max-width: 1019px) {
+      justify-self: stretch;
+      max-width: none;
       position: static;
       border-left: none;
       border-top: 1px solid var(--ed-border);
